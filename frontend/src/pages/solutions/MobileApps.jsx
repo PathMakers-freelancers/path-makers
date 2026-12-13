@@ -5,18 +5,18 @@ import './SolutionDetail.css';
 
 const MobileApps = () => {
   useSEO({
-    title: 'Mobile App Development | Custom Mobile Applications — PathMakers Technologies',
+    title: 'Mobile Applications & Engineering Showcase — PathMakers',
     description:
-      'PathMakers Technologies offers custom mobile app development for Android and iOS. We build purpose-built mobile applications for businesses in Tamil Nadu and across India.',
+      'Explore mobile application design and cross-platform development patterns from the PathMakers independent freelance technology collaboration.',
     canonical: 'https://pathmakerstech.in/solutions/mobile-apps',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       '@id': 'https://pathmakerstech.in/solutions/mobile-apps#webpage',
       url: 'https://pathmakerstech.in/solutions/mobile-apps',
-      name: 'Mobile App Development | PathMakers Technologies',
+      name: 'Mobile Application Architecture — PathMakers',
       description:
-        'Custom mobile app development services for Android and iOS by PathMakers Technologies, Tamil Nadu.',
+        'Mobile application architecture and cross-platform development showcase from the PathMakers freelance collaboration.',
       breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -43,47 +43,45 @@ const MobileApps = () => {
 
       <section className="sd-hero">
         <div className="sd-hero-content">
-          <div className="sd-eyebrow">MOBILE APP DEVELOPMENT</div>
+          <div className="sd-eyebrow">PROJECT ARCHITECTURE — MOBILE APPS</div>
           <h1 className="sd-title">
-            Custom Mobile Apps<br />
-            <span className="sd-highlight">Made for Your Users.</span>
+            Mobile Applications<br />
+            <span className="sd-highlight">Designed Around Users.</span>
           </h1>
           <p className="sd-desc">
-            PathMakers Technologies builds custom mobile applications for Android and iOS that are
-            designed around your users and your business. Whether it's a customer-facing app, a
-            field operations tool, or an internal business app — our mobile app development is
-            focused on what your users actually need to do.
+            Developed as part of the PathMakers freelance collaboration, our mobile engineering
+            work focused on intuitive usability on Android and iOS devices — connecting users
+            cleanly with daily workflows and real-time updates.
           </p>
           <div className="sd-cta-row">
-            <Link to="/lets-build" className="sd-btn-primary">Start Your Project →</Link>
-            <Link to="/solutions" className="sd-btn-secondary">All Solutions</Link>
+            <Link to="/products" className="sd-btn-primary">Explore Project Showcase →</Link>
+            <Link to="/solutions" className="sd-btn-secondary">All Approaches</Link>
           </div>
         </div>
       </section>
 
       <section className="sd-section">
         <div className="sd-section-inner">
-          <h2 className="sd-section-title">Custom Mobile App Development</h2>
+          <h2 className="sd-section-title">Practical Mobile App Development</h2>
           <p className="sd-section-text">
-            Custom mobile app development means building an app specifically for your business needs —
-            not adapting a template or white-labelling an existing product. PathMakers Technologies
-            designs and develops mobile applications that match your workflow, your users, and your
-            growth plans.
+            Building purposeful mobile software meant designing interfaces around what users
+            actually need to complete on the move — avoiding clutter, ensuring fast response times,
+            and integrating smoothly with backend APIs.
           </p>
         </div>
       </section>
 
       <section className="sd-section sd-alt-bg">
         <div className="sd-section-inner">
-          <h2 className="sd-section-title">Mobile Apps We Build</h2>
+          <h2 className="sd-section-title">Mobile Use Cases Explored</h2>
           <div className="sd-grid">
             {[
-              { title: 'Customer-Facing Apps', desc: 'Mobile apps that let your customers interact with your business — bookings, orders, support, and more.' },
-              { title: 'Field Operations Apps', desc: 'Apps for teams on the ground — task management, check-ins, reporting, and real-time updates.' },
-              { title: 'Internal Business Apps', desc: 'Apps that connect your internal teams with the data and workflows they need, on the go.' },
-              { title: 'E-Commerce Mobile Apps', desc: 'Custom mobile shopping experiences tailored to your products and business model.' },
-              { title: 'Service & Booking Apps', desc: 'Mobile apps for scheduling, appointments, and service delivery management.' },
-              { title: 'Cross-Platform Mobile Apps', desc: 'Apps that run on both Android and iOS from a single codebase — efficient and consistent.' },
+              { title: 'User-Facing Companion Apps', desc: 'Mobile interfaces allowing users to view schedules, updates, and account records easily.' },
+              { title: 'Field Operations Tools', desc: 'Mobile utilities for task check-ins, field reporting, and real-time status updates.' },
+              { title: 'Internal Team Utilities', desc: 'Apps connecting staff with operational workflows and alerts on the go.' },
+              { title: 'Notification-Driven Workflows', desc: 'Push alerts and real-time messaging integrations keeping stakeholders informed.' },
+              { title: 'Service & Booking Flows', desc: 'Structured interfaces for managing appointments, requests, and follow-ups.' },
+              { title: 'Cross-Platform Codebases', desc: 'Shared mobile architectures targeting both Android and iOS efficiently.' },
             ].map((item, i) => (
               <div className="sd-card" key={i}>
                 <h3 className="sd-card-title">{item.title}</h3>
@@ -96,23 +94,26 @@ const MobileApps = () => {
 
       <section className="sd-section">
         <div className="sd-section-inner">
-          <h2 className="sd-section-title">How We Approach Mobile App Development</h2>
+          <h2 className="sd-section-title">Engineering Focus Areas</h2>
           <ul className="sd-list">
-            <li>User experience comes first — we design around how your users think, not how engineers think.</li>
-            <li>Native performance on Android and iOS using React Native or platform-specific development.</li>
-            <li>Offline support and data sync for apps used in low-connectivity environments.</li>
-            <li>Secure data handling and backend API integration with your existing systems.</li>
-            <li>Post-launch support, updates, and version management.</li>
+            <li>Usability first — designing navigation around real user habits.</li>
+            <li>Consistent performance across Android and iOS platforms.</li>
+            <li>Resilient data handling for variable mobile network conditions.</li>
+            <li>Secure API authentication and backend synchronization.</li>
+            <li>Clear testing and deployment practices across device sizes.</li>
           </ul>
         </div>
       </section>
 
       <section className="sd-cta-section">
-        <h2 className="sd-cta-title">Let's Build Your Mobile App</h2>
+        <h2 className="sd-cta-title">Explore Completed Projects</h2>
         <p className="sd-cta-desc">
-          Tell us what your users need to do and we'll figure out the right mobile approach for your business.
+          Browse the showcased software implementations from the PathMakers collaboration.
         </p>
-        <Link to="/lets-build" className="sd-btn-primary">Let's Build →</Link>
+        <div className="sd-cta-row" style={{ justifyContent: 'center' }}>
+          <Link to="/products" className="sd-btn-primary">Explore Projects →</Link>
+          <Link to="/lets-build" className="sd-btn-secondary">Status &amp; Contact</Link>
+        </div>
       </section>
     </main>
   );

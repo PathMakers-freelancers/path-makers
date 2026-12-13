@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import useSEO from '../hooks/useSEO';
 import './Home.css';
 import homeHeroImg from '../assets/homehero.png';
@@ -158,18 +159,18 @@ const guidanceFaqData = [
   { icon: '💼', question: "Buy existing or build custom?", answer: "If an off-the-shelf SaaS solves 90% of your problem, use it. If your unique workflow is your competitive advantage, build custom." },
   { icon: '⚙️', question: "What should I automate?", answer: "Automate repetitive, low-value tasks that take up your team's time. Don't automate edge cases or complex human judgments." },
   { icon: '✋', question: "What should remain manual?", answer: "Anything requiring deep empathy, complex negotiations, or rare exceptions is usually better left in human hands." },
-  { icon: '📄', question: "What information should I prepare?", answer: "Just a clear understanding of your business problem. We don't need technical specs—we need to know what you're trying to solve." },
-  { icon: '❓', question: "What questions should I ask a software company?", answer: "Ask about their process, who owns the code, how they handle changes in scope, and what happens after launch." }
+  { icon: '📄', question: "What information should I prepare?", answer: "A clear understanding of the operational problem matters most—more than technical jargon—so software aligns with real workflows." },
+  { icon: '❓', question: "What questions matter before building software?", answer: "Ask about workflow alignment, code and data ownership, handling scope changes, and long-term maintainability." }
 ];
 
 const faqData = [
-  { question: "How much does a project cost?", answer: "Project costs vary depending on the scope, features, and complexity. We offer competitive pricing and provide transparent, detailed quotes after our initial technical consultation." },
-  { question: "What is the typical timeline?", answer: "A standard web or mobile application takes between 4 to 12 weeks. We establish clear milestones during the planning phase to ensure timely and predictable delivery." },
-  { question: "Do you provide hosting and domain?", answer: "Yes, we handle the entire deployment pipeline, including domain registration, SSL certificates, and scalable cloud hosting on AWS, GCP, or Vercel." },
-  { question: "What about maintenance and support?", answer: "We provide comprehensive post-launch support and maintenance packages. This includes bug fixes, security patches, server monitoring, and feature upgrades." },
-  { question: "Can I get a product subscription or lifetime access?", answer: "Depending on the software, we offer both flexible monthly/yearly SaaS subscriptions as well as one-time lifetime enterprise licensing." },
-  { question: "Will I own the source code?", answer: "PathMakers products are proprietary software. Purchasing a subscription or lifetime access provides the agreed usage rights for the selected product and configuration. The underlying source code, architecture and developer rights remain with PathMakers Technologies." },
-  { question: "How do you handle my data and security?", answer: "Security is our top priority. We implement industry-standard encryption, secure JWT authentication, and strictly adhere to data privacy laws." }
+  { question: "Is PathMakers accepting new development projects?", answer: "No. PathMakers originated as an independent freelance technology collaboration during our academic years and is maintained solely as a historical showcase. It is no longer accepting new development projects." },
+  { question: "Was PathMakers a registered company or legal entity?", answer: "No. PathMakers was never incorporated as a registered company or established as a separate legal business entity. It was an academic-era independent freelance collaboration." },
+  { question: "What domains were explored during the collaboration?", answer: "Projects spanned education (Vidhai ERP, FeatherLMS), insurance operations (Insurance CRM / Twinsure), and custom workflow automation." },
+  { question: "How were hosting and deployment handled?", answer: "Applications were built for practical web and cloud deployment pipelines using modern infrastructure such as AWS, GCP, and Vercel." },
+  { question: "How were product access models structured?", answer: "Software solutions like Vidhai ERP were structured to support modular configurations, offering both periodic subscription and one-time usage models." },
+  { question: "Who holds rights to showcased source code?", answer: "Applications delivered under specific arrangements provided agreed usage rights, while underlying reusable codebases and architecture remained with PathMakers contributors unless agreed otherwise." },
+  { question: "How is data and security approached?", answer: "Security best practices were applied across projects, including encrypted connections, role-based authentication, and responsible data handling." }
 ];
 
 const Home = () => {
@@ -183,18 +184,18 @@ const Home = () => {
   const caseSliderRef = useRef(null);
 
   useSEO({
-    title: 'PathMakers Technologies | Custom Software Development Company in Tamil Nadu',
+    title: 'PathMakers | Independent Freelance Software Project Showcase',
     description:
-      'PathMakers Technologies is a software development company in Tamil Nadu building custom software solutions, web applications, mobile apps, business automation, ERP and CRM systems for your business.',
+      'PathMakers — Independent Freelance Technology Collaboration. Explore practical software development projects across education, insurance, finance and business applications.',
     canonical: 'https://pathmakerstech.in/',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       '@id': 'https://pathmakerstech.in/#webpage',
       url: 'https://pathmakerstech.in/',
-      name: 'PathMakers Technologies | Custom Software Development Company',
+      name: 'PathMakers | Independent Freelance Software Project Showcase',
       description:
-        'PathMakers Technologies builds custom software, web applications, mobile apps, business automation, ERP and CRM solutions in Tamil Nadu, India.',
+        'Historical showcase of practical software development projects created through the PathMakers independent academic-era freelance collaboration.',
       isPartOf: { '@id': 'https://pathmakerstech.in/#website' },
     },
   });
@@ -333,25 +334,25 @@ const Home = () => {
             <div className="container hero-container">
               <div className="hero-content">
                 <div className="breadcrumb">
-                  IDEAS / TECHNOLOGY / <span className="gold-text">SOLUTIONS</span>
+                  ARCHIVE / FREELANCE COLLABORATION / <span className="gold-text">PROJECT SHOWCASE</span>
                 </div>
                 <h1 className="hero-title">
                   PATHMAKERS<br />
-                  <span className="gold-text">TECHNOLOGIES</span><br />
-                  {/* <span className="light-text">FREELANCERS</span> */}
+                  <span className="gold-text">PROJECT SHOWCASE</span>
                 </h1>
                 <p className="hero-subtitle">
-                  We don't just build <strong>software</strong>. We find the right path for your business — with technology, strategy and a deep understanding of what really matters.
+                  An independent academic-era freelance technology collaboration. Explore practical <strong>software</strong> solutions developed around real-world workflows and challenges.
                 </p>
                 <div className="hero-actions">
-                  <a href="#build" className="btn-primary">Let's Build &rarr;</a>
+                  <Link to="/products" className="btn-primary">Explore Projects &rarr;</Link>
                   <a href="#solutions" className="btn-outline">
-                    Explore Solutions <span className="play-icon">▶</span>
+                    Explore Architecture <span className="play-icon">▶</span>
                   </a>
                 </div>
                 <div className="hero-tags">
-                  <span className="icon-tag">🌐</span> Your Vision &nbsp;+&nbsp; Our Technology &nbsp;=&nbsp; Real Growth
+                  <span className="icon-tag">🌐</span> Independent Collaboration &nbsp;•&nbsp; Practical Software Showcase &nbsp;•&nbsp; Historical Archive
                 </div>
+                <p className="status-micro-note">Currently not accepting new projects.</p>
               </div>
               <div className="hero-graphics">
                 {/* This would be the complex interactive graphic, we will style a placeholder or use an image */}
@@ -382,7 +383,7 @@ const Home = () => {
                 <br/><br/>
                 Sound familiar? You're not alone.
               </p>
-              <a href="#help" className="btn-dark">See How We Help &rarr;</a>
+              <a href="#guidance" className="btn-dark">See How Decisions Worked &rarr;</a>
             </div>
             <div className="problem-cards">
               <div className="problem-card">
@@ -433,9 +434,9 @@ const Home = () => {
                 <span className="gold">LET'S UNDERSTAND.</span>
               </h2>
               <p className="guidance-desc">
-                We help you think clearly — not just build quickly. Get free guidance to make the right decisions for your business, your team and your future.
+                Practical engineering meant thinking clearly before writing code — understanding what actually needed to be automated, integrated, or simplified.
               </p>
-              <a href="#guide" className="btn-primary" style={{marginTop: '20px'}}>Get Free Guidance &rarr;</a>
+              <Link to="/about" className="btn-primary" style={{marginTop: '20px'}}>About the Collaboration &rarr;</Link>
             </div>
 
             <div className="guidance-faq">
@@ -490,17 +491,17 @@ const Home = () => {
           <div className="container solutions-container">
             <div className="solutions-header">
                <div className="solutions-header-left">
-                 <div className="section-label">OUR SOLUTIONS</div>
+                 <div className="section-label">ENGINEERING APPROACHES</div>
                  <h2 className="section-title">
                    THERE ISN'T ONE<br/>
                    <span className="gold">RIGHT SOFTWARE.</span>
                  </h2>
                  <p className="solutions-desc">
-                   Every business is different. That's why we offer multiple ways to solve your problems — whether it's through a web app, mobile app, automation or a fully custom solution.
+                   Every operational challenge is different. Our freelance collaboration explored multiple ways to solve real problems — through web apps, mobile apps, automation, and tailored software.
                  </p>
-                 <a href="#all-solutions" className="link-arrow">
-                   <span className="link-icon">🎯</span> Explore All Solutions &rarr;
-                 </a>
+                 <Link to="/solutions" className="link-arrow">
+                   <span className="link-icon">🎯</span> Explore All Approaches &rarr;
+                 </Link>
                </div>
             </div>
             <div className="solutions-grid">
@@ -510,8 +511,8 @@ const Home = () => {
                      <div className="solution-icon-wrapper"><span className="solution-icon">🌐</span></div>
                      <h3>Web Applications</h3>
                    </div>
-                   <p>Power your business online with secure, scalable and high-performance web applications.</p>
-                   <a href="#learn" className="link-arrow-small">Learn More &rarr;</a>
+                   <p>Browser-based operational tools, portals, and dashboards built for speed and reliability.</p>
+                   <Link to="/solutions/web-applications" className="link-arrow-small">Explore Implementation &rarr;</Link>
                  </div>
                  <div className="solution-graphic">
                     <img src={desktopImg} alt="Web Applications" />
@@ -524,8 +525,8 @@ const Home = () => {
                      <div className="solution-icon-wrapper"><span className="solution-icon">📱</span></div>
                      <h3>Mobile Applications</h3>
                    </div>
-                   <p>Connect with your users anywhere, anytime with intuitive mobile apps.</p>
-                   <a href="#learn" className="link-arrow-small">Learn More &rarr;</a>
+                   <p>Purpose-built Android and iOS interfaces focused on clear everyday usability.</p>
+                   <Link to="/solutions/mobile-apps" className="link-arrow-small">Explore Implementation &rarr;</Link>
                  </div>
                  <div className="solution-graphic">
                     <img src={mobileImg} alt="Mobile Applications" />
@@ -538,8 +539,8 @@ const Home = () => {
                      <div className="solution-icon-wrapper"><span className="solution-icon">⚙️</span></div>
                      <h3>Business Automation</h3>
                    </div>
-                   <p>Reduce manual work, eliminate repetitive tasks and improve productivity with smart automation.</p>
-                   <a href="#learn" className="link-arrow-small">Learn More &rarr;</a>
+                   <p>Reducing manual work and repetitive tasks with structured workflow automation.</p>
+                   <Link to="/solutions/business-automation" className="link-arrow-small">Explore Implementation &rarr;</Link>
                  </div>
                  <div className="solution-graphic">
                     <img src={businessImg} alt="Business Automation" />
@@ -552,8 +553,8 @@ const Home = () => {
                      <div className="solution-icon-wrapper"><span className="solution-icon">{'</>'}</span></div>
                      <h3>Custom Software</h3>
                    </div>
-                   <p>Tailored solutions for your unique workflows, processes and goals.</p>
-                   <a href="#learn" className="link-arrow-small">Learn More &rarr;</a>
+                   <p>Tailored software architectures built around specific operational rules and workflows.</p>
+                   <Link to="/solutions/custom-software" className="link-arrow-small">Explore Implementation &rarr;</Link>
                  </div>
                  <div className="solution-graphic">
                     <img src={customImg} alt="Custom Software" />
@@ -569,15 +570,15 @@ const Home = () => {
             
             {/* LEFT SIDE */}
             <div className="products-left">
-              <div className="section-label">OUR PRODUCTS</div>
+              <div className="section-label">PROJECT SHOWCASE</div>
               <h2 className="section-title">
-                OR MAYBE IT'S<br/>
+                PRACTICAL SOFTWARE<br/>
                 <span className="gold">ALREADY BUILT.</span>
               </h2>
               <p className="products-desc">
-                Our ready-to-use products are built with <strong>real</strong> business needs in mind. Get started faster, with proven solutions that you can configure to fit your requirements.
+                Explore completed applications developed during the PathMakers collaboration — built around <strong>real-world</strong> workflows and configurable requirements.
               </p>
-              <a href="#all-products" className="btn-primary products-explore-btn">Explore Products &rarr;</a>
+              <Link to="/products" className="btn-primary products-explore-btn">Explore Showcase &rarr;</Link>
             </div>
             
             {/* RIGHT SIDE */}
@@ -613,7 +614,7 @@ const Home = () => {
                         <span className="tag">Payments</span>
                         <span className="tag">Certificates</span>
                       </div>
-                      <a href="#product-1" className="link-arrow-small">View Details &rarr;</a>
+                      <Link to="/products" className="link-arrow-small">View Project Details &rarr;</Link>
                     </div>
                   </div>
                 )}
@@ -635,7 +636,7 @@ const Home = () => {
                         <span className="tag">Claims</span>
                         <span className="tag">Reports</span>
                       </div>
-                      <a href="#product-2" className="link-arrow-small">View Details &rarr;</a>
+                      <Link to="/products" className="link-arrow-small">View Project Details &rarr;</Link>
                     </div>
                   </div>
                 )}
@@ -657,7 +658,7 @@ const Home = () => {
                         <span className="tag">Staff</span>
                         <span className="tag">Reports</span>
                       </div>
-                      <a href="#product-3" className="link-arrow-small">View Details &rarr;</a>
+                      <Link to="/products/vidhai-erp" className="link-arrow-small">View Project Details &rarr;</Link>
                     </div>
                   </div>
                 )}
@@ -665,9 +666,9 @@ const Home = () => {
                 {['Business', 'Others'].includes(activeFilter) && (
                   <div className="empty-products-msg">
                     <div className="empty-icon">💡</div>
-                    <h3>Tell us your problem, we'll create a solution for you.</h3>
-                    <p>We specialize in building custom, high-performance software tailored perfectly to your unique business requirements.</p>
-                    <a href="#contact" className="btn-primary" style={{marginTop: '20px', padding: '10px 24px'}}>Let's Build It</a>
+                    <h3>Independent Software Project Showcase</h3>
+                    <p>PathMakers is maintained as a historical archive of completed collaboration projects and is no longer accepting new development requests.</p>
+                    <Link to="/lets-build" className="btn-primary" style={{marginTop: '20px', padding: '10px 24px'}}>Status &amp; Contact</Link>
                   </div>
                 )}
 
@@ -690,7 +691,7 @@ const Home = () => {
               <p className="transparency-desc">
                 You deserve to know what you're paying for. We believe in complete transparency — from development to hosting, from third-party services to ongoing support.
               </p>
-              <a href="#how-it-works" className="btn-outline-gold transparency-cta-btn">See How It Works &rarr;</a>
+              <a href="#how-we-work" className="btn-outline-gold transparency-cta-btn">See How It Worked &rarr;</a>
             </div>
 
             {/* COLUMN 2: Graphic and List */}
@@ -795,11 +796,11 @@ const Home = () => {
                 <span className="gold">LOOK LIKE?</span>
               </h2>
               <p className="case-studies-desc">
-                Real businesses. Real challenges. Real solutions.<br/>
-                Explore how we've helped different organizations<br/>
-                solve their problems with the right technology.
+                Real challenges. Practical engineering.<br/>
+                Explore how projects built during the collaboration<br/>
+                addressed operational bottlenecks with the right technology.
               </p>
-              <a href="#all-cases" className="btn-primary" style={{marginTop: '30px', background: 'var(--accent-gold)', borderColor: 'var(--accent-gold)'}}>View All Case Studies &rarr;</a>
+              <Link to="/products" className="btn-primary" style={{marginTop: '30px', background: 'var(--accent-gold)', borderColor: 'var(--accent-gold)'}}>Explore All Projects &rarr;</Link>
             </div>
             
             <div className="case-studies-slider-wrapper" style={{position: 'relative', flex: 1, minWidth: 0}}>
@@ -837,10 +838,10 @@ const Home = () => {
                 </div>
               </div>
               
-              <button className="slider-nav-left" onClick={scrollCasePrev}>
+              <button className="slider-nav-left" onClick={scrollCasePrev} aria-label="Previous project case study">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
               </button>
-              <button className="slider-nav-right" onClick={scrollCaseNext}>
+              <button className="slider-nav-right" onClick={scrollCaseNext} aria-label="Next project case study">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
               </button>
             </div>
@@ -860,11 +861,11 @@ const Home = () => {
                 <span className="gold">YOUR BUSINESS.</span>
               </h2>
               <p className="process-desc">
-                We follow a clear and collaborative process,<br/>
-                so you always know what's happening, what's next,<br/>
-                and how your ideas are turning into real solutions.
+                Our projects followed a clear and collaborative workflow,<br/>
+                ensuring every requirement was understood, designed,<br/>
+                tested, and deployed cleanly.
               </p>
-              <a href="#how-we-work" className="btn-primary" style={{marginTop: '30px', background: 'var(--accent-gold)', borderColor: 'var(--accent-gold)'}}>See How We Work &rarr;</a>
+              <Link to="/solutions" className="btn-primary" style={{marginTop: '30px', background: 'var(--accent-gold)', borderColor: 'var(--accent-gold)'}}>Explore Engineering Process &rarr;</Link>
             </div>
             
             <div className="process-content-box">
@@ -975,7 +976,7 @@ const Home = () => {
                 latest trend. Our tech stack is flexible, scalable and<br/>
                 built for performance, security and long-term growth.
               </p>
-              <a href="#tech" className="btn-primary" style={{marginTop: '30px', background: 'var(--accent-gold)', borderColor: 'var(--accent-gold)'}}>Explore Our Stack &rarr;</a>
+              <Link to="/products" className="btn-primary" style={{marginTop: '30px', background: 'var(--accent-gold)', borderColor: 'var(--accent-gold)'}}>View Built Projects &rarr;</Link>
             </div>
             
             <div className="tech-right">
@@ -1056,10 +1057,10 @@ const Home = () => {
                 DEVELOPERS.
               </h2>
               <p className="why-us-desc" style={{color: 'rgba(255,255,255,0.9)'}}>
-                We're your <strong>technology</strong> partner — focused on<br/>
-                understanding, building and growing with you.
+                An independent <strong>freelance collaboration</strong> focused on<br/>
+                understanding real workflows and building practical solutions.
               </p>
-              <a href="#contact" className="btn-primary" style={{marginTop: '30px', color: 'white'}}>Why Choose Us &rarr;</a>
+              <Link to="/about" className="btn-primary" style={{marginTop: '30px', color: 'white'}}>About Collaboration &rarr;</Link>
             </div>
             
             <div className="why-us-right">
@@ -1142,10 +1143,10 @@ const Home = () => {
                 <span style={{color: 'var(--accent-gold)'}}>REAL RESULTS.</span>
               </h2>
               <p className="trust-desc" style={{color: '#475569', marginBottom: '30px', fontSize: '0.95rem', lineHeight: '1.6'}}>
-                We're proud to work with forward-thinking businesses
-                across different industries. Here's what they say about us.
+                Practical software systems delivered across education,
+                insurance, and operational workflows during our collaboration.
               </p>
-              <a href="#clients" className="btn-primary" style={{ background: 'linear-gradient(90deg, #c4923e 0%, #996b20 100%)', borderColor: 'rgba(255, 255, 255, 0.2)', color: 'white', padding: '12px 28px', borderRadius: '30px', fontWeight: '500', display: 'inline-block' }}>View All Clients &rarr;</a>
+              <Link to="/products" className="btn-primary" style={{ background: 'linear-gradient(90deg, #c4923e 0%, #996b20 100%)', borderColor: 'rgba(255, 255, 255, 0.2)', color: 'white', padding: '12px 28px', borderRadius: '30px', fontWeight: '500', display: 'inline-block' }}>Explore Projects &rarr;</Link>
             </div>
             
             <div className="trust-middle">
@@ -1215,8 +1216,8 @@ const Home = () => {
                     </div>
                   </div>
                   <div className="testimonial-nav">
-                    <button className="t-nav-btn prev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
-                    <button className="t-nav-btn next"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+                    <button className="t-nav-btn prev" aria-label="Previous testimonial"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+                    <button className="t-nav-btn next" aria-label="Next testimonial"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
                   </div>
                 </div>
               </div>
@@ -1236,11 +1237,11 @@ const Home = () => {
                 <span style={{color: 'var(--accent-gold)'}}>ASKED QUESTIONS</span>
               </h2>
               <p className="faq-desc">
-                Everything you need to know before you start.<br/>
-                If you don't find what you're looking for, just reach out —<br/>
-                we're happy to help.
+                Key information about the PathMakers collaboration,<br/>
+                historical status, and completed software projects.<br/>
+                Review status or reach out for general inquiries.
               </p>
-              <a href="#all-faqs" className="btn-primary" style={{ background: 'linear-gradient(90deg, #c4923e 0%, #996b20 100%)', borderColor: 'rgba(255, 255, 255, 0.2)', color: 'white', padding: '12px 28px', borderRadius: '30px', fontWeight: '500', display: 'inline-block', border: 'none', marginTop: '10px' }}>View All FAQs &rarr;</a>
+              <Link to="/about" className="btn-primary" style={{ background: 'linear-gradient(90deg, #c4923e 0%, #996b20 100%)', borderColor: 'rgba(255, 255, 255, 0.2)', color: 'white', padding: '12px 28px', borderRadius: '30px', fontWeight: '500', display: 'inline-block', border: 'none', marginTop: '10px' }}>Read Disclaimer &amp; Story &rarr;</Link>
             </div>
             
             <div className="faq-middle">
@@ -1273,13 +1274,13 @@ const Home = () => {
             
             <div className="cta-right">
               <div className="cta-card" style={{ backgroundImage: `url(${ctaBgImg})` }}>
-                <div className="section-label" style={{color: 'rgba(255,255,255,0.6)'}}>READY TO START?</div>
-                <h3>Have a problem<br/>worth solving?</h3>
+                <div className="section-label" style={{color: 'rgba(255,255,255,0.6)'}}>CURRENT STATUS</div>
+                <h3>Historical<br/>Project Showcase.</h3>
                 <p>
-                  Tell us how your business works.<br/>
-                  We'll help you find the right path.
+                  Academic-era freelance collaboration.<br/>
+                  No longer accepting new projects.
                 </p>
-                <a href="#build" className="btn-primary">Let's Build &rarr;</a>
+                <Link to="/lets-build" className="btn-primary">Status &amp; Contact &rarr;</Link>
               </div>
             </div>
           </div>

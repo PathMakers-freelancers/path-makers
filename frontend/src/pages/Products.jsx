@@ -107,18 +107,18 @@ const Products = () => {
   const [activeUsage, setActiveUsage] = useState('Any');
 
   useSEO({
-    title: 'Products | Business Software Solutions — PathMakers Technologies',
+    title: 'Project Showcase & Products | Vidhai ERP & Software Solutions — PathMakers',
     description:
-      'Explore software products by PathMakers Technologies including Vidhai ERP — a school management software and school ERP designed for schools in Tamil Nadu.',
+      'Explore practical software development projects built as part of the PathMakers independent freelance collaboration, including Vidhai ERP school management software.',
     canonical: 'https://pathmakerstech.in/products',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       '@id': 'https://pathmakerstech.in/products#webpage',
       url: 'https://pathmakerstech.in/products',
-      name: 'Software Products by PathMakers Technologies',
+      name: 'Software Project Showcase — PathMakers',
       description:
-        'Business software products by PathMakers Technologies including Vidhai ERP — school management software for Tamil Nadu schools.',
+        'Practical software project showcase from the PathMakers freelance collaboration, featuring Vidhai ERP and modular applications.',
       isPartOf: { '@id': 'https://pathmakerstech.in/#website' },
     },
   });
@@ -144,17 +144,17 @@ const Products = () => {
         
         <div className="p-hero-container">
           <div className="p-hero-content-left">
-          <div className="p-hero-subtitle">OUR PRODUCTS</div>
+          <div className="p-hero-subtitle">PROJECT SHOWCASE</div>
           <h1 className="p-hero-title">
             SOME SOLUTIONS DON'T<br />
             NEED TO BE <span className="p-hero-highlight">BUILT AGAIN.</span>
           </h1>
           <p className="p-hero-desc">
-            Ready-to-use software for problems businesses<br />
-            already know — configurable around what you<br />
-            actually need.
+            Practical, configurable software applications developed<br />
+            as part of the PathMakers freelance collaboration to solve<br />
+            real-world operational workflows.
           </p>
-          <button className="p-btn-explore">Explore Products &rarr;</button>
+          <a href="#products-list" className="p-btn-explore" style={{ textDecoration: 'none' }}>Explore Showcase &rarr;</a>
           
           <div className="p-hero-features">
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg> Proven Solutions</span>
@@ -163,19 +163,22 @@ const Products = () => {
             <div className="p-hero-divider"></div>
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg> Grow With You</span>
           </div>
+          <p className="status-micro-note status-micro-note--light" style={{ display: 'flex', marginTop: '16px' }}>
+            Currently not accepting new projects.
+          </p>
           </div>
         </div>
       </section>
 
       {/* 02 - Products Grid with Compact Filters */}
-      <section className="p-products-section">
+      <section id="products-list" className="p-products-section">
         <div className="p-products-header-compact">
           <div className="p-products-header-left">
-            <div className="p-products-subtitle">OUR PRODUCTS</div>
-            <h2 className="p-products-title">READY-TO-USE SOFTWARE SOLUTIONS</h2>
+            <div className="p-products-subtitle">PROJECT SHOWCASE</div>
+            <h2 className="p-products-title">SHOWCASED SOFTWARE SOLUTIONS</h2>
             <p className="p-products-desc">
-              Explore our products and find the one that fits your needs. Each product comes with<br />
-              core features, flexible options and clear usage models.
+              Explore implementations developed during the PathMakers collaboration. Each project features<br />
+              modular capabilities, configurable workflows, and clear deployment models.
             </p>
           </div>
           
@@ -233,10 +236,10 @@ const Products = () => {
                     </div>
                     {product.link ? (
                       <a href={product.link} target="_blank" rel="noreferrer" className="p-btn-explore-card">
-                        Explore Product &rarr;
+                        Visit Live Application &rarr;
                       </a>
                     ) : (
-                      <button className="p-btn-explore-card">Explore Product &rarr;</button>
+                      <Link to="/products/vidhai-erp" className="p-btn-explore-card">View Project Details &rarr;</Link>
                     )}
                   </div>
                 </div>
@@ -247,9 +250,9 @@ const Products = () => {
               <div style={{ width: '60px', height: '60px', borderRadius: '50%', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '20px', boxShadow: '0 4px 10px rgba(0,0,0,0.05)', color: '#B98031' }}>
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
               </div>
-              <h3 style={{ fontSize: '1.2rem', fontWeight: '700', marginBottom: '10px', color: '#111827' }}>More Products Upcoming</h3>
-              <p style={{ fontSize: '0.85rem', color: '#6B7280', lineHeight: '1.5', maxWidth: '200px', marginBottom: '20px' }}>Get ready to explore more solutions tailored for your business needs soon.</p>
-              <div style={{ padding: '8px 16px', background: 'rgba(185, 128, 49, 0.1)', color: '#B98031', borderRadius: '20px', fontSize: '0.75rem', fontWeight: '600' }}>Coming Soon</div>
+              <h3 style={{ fontSize: '1.2rem', fontWeight: '700', marginBottom: '10px', color: '#111827' }}>Additional Collaborations</h3>
+              <p style={{ fontSize: '0.85rem', color: '#6B7280', lineHeight: '1.5', maxWidth: '220px', marginBottom: '20px' }}>Other domain projects developed include Insurance CRM (Twinsure) and FeatherLMS.</p>
+              <Link to="/products/vidhai-erp" style={{ padding: '8px 16px', background: 'rgba(185, 128, 49, 0.12)', color: '#B98031', borderRadius: '20px', fontSize: '0.75rem', fontWeight: '600', textDecoration: 'none' }}>Explore Vidhai ERP &rarr;</Link>
             </div>
           </div>
         </div>
@@ -266,7 +269,7 @@ const Products = () => {
             that are relevant to your business instead of paying for<br />
             everything simply because it exists.
           </p>
-          <button className="p-btn-explore p-btn-explore-alt">Explore Available Products &rarr;</button>
+          <Link to="/products/vidhai-erp" className="p-btn-explore p-btn-explore-alt" style={{ textDecoration: 'none' }}>View Vidhai ERP Details &rarr;</Link>
         </div>
 
         <div className="p-config-right">
@@ -430,7 +433,7 @@ const Products = () => {
 
         <div className="p-pricing-disclaimer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> 
-          <span>Availability of features, support, updates and other inclusions may differ by product and selected configuration.<br/>The exact terms will be explained <strong>before</strong> purchase.</span>
+          <span>This matrix reflects the modular access structure designed during the collaboration.<br/>PathMakers is maintained as a historical showcase and is <strong>not</strong> accepting new development projects.</span>
         </div>
       </section>
 
@@ -498,43 +501,43 @@ const Products = () => {
 
         {/* Right light content panel */}
         <div className="p-software-right">
-          <p className="p-sw-para">PathMakers products are proprietary software. Purchasing a subscription or lifetime access provides the agreed usage rights for the selected product and configuration.</p>
-          <p className="p-sw-para">The underlying source code, architecture and developer rights remain with PathMakers Technologies.</p>
+          <p className="p-sw-para">Applications showcased under PathMakers were delivered with agreed usage rights for the selected product and configuration.</p>
+          <p className="p-sw-para">The underlying source code, reusable architecture, and implementation rights remained with PathMakers contributors unless agreed otherwise.</p>
           <div className="p-sw-callout">
             <div className="p-sw-callout-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
-            <p>This allows us to maintain, improve and <span className="p-sw-highlight">evolve the product</span> while continuing to provide it as a product to its users.</p>
+            <p>This structure enabled continuous refinement and <span className="p-sw-highlight">modular maintenance</span> across independent deployments.</p>
           </div>
         </div>
       </section>
 
-      {/* 08 - Not Sure / Before You Buy */}
+      {/* 08 - Historical Status & Implementation Review */}
       <section className="p-notsure-section">
         <div className="p-notsure-left">
-          <div className="p-notsure-subtitle">NOT SURE WHAT FITS?</div>
-          <h2 className="p-notsure-title">NOT SURE WHICH PRODUCT<br/><span className="p-highlight">FITS YOUR BUSINESS?</span></h2>
-          <p className="p-notsure-bold">That's exactly what we're here for.</p>
-          <p className="p-notsure-desc">Tell us what you currently do, what isn't working, and what you need. We'll help you understand which available product — or configuration — makes sense for your business.</p>
+          <div className="p-notsure-subtitle">HISTORICAL PROJECT ARCHIVE</div>
+          <h2 className="p-notsure-title">EXPLORE THE<br/><span className="p-highlight">IMPLEMENTATION DETAILS.</span></h2>
+          <p className="p-notsure-bold">Built as an independent academic-era freelance collaboration.</p>
+          <p className="p-notsure-desc">PathMakers is preserved as a showcase of real-world software systems — demonstrating practical workflows across school management, insurance operations, and learning platforms. The initiative is no longer actively accepting new development projects.</p>
           <div className="p-notsure-btns">
-            <button className="p-btn-talk">Talk to PathMakers &rarr;</button>
-            <button className="p-btn-guidance">
+            <Link to="/products/vidhai-erp" className="p-btn-talk" style={{ textDecoration: 'none' }}>Explore Vidhai ERP &rarr;</Link>
+            <Link to="/lets-build" className="p-btn-guidance" style={{ textDecoration: 'none' }}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              Get Free Guidance
-            </button>
+              Status &amp; Contact
+            </Link>
           </div>
         </div>
         <div className="p-notsure-right">
-          <h3 className="p-notsure-q-title">BEFORE YOU BUY, ASK THESE QUESTIONS.</h3>
-          <p className="p-notsure-q-desc">We don't expect you to make a decision based on a product page alone. We'll discuss the product, features, configuration, pricing, hosting, data handling, training, support and other relevant details with you before you proceed.</p>
+          <h3 className="p-notsure-q-title">KEY QUESTIONS SHAPING EVERY PROJECT.</h3>
+          <p className="p-notsure-q-desc">Every project showcased here began by clarifying practical requirements — scope, data handling, hosting, modularity, and long-term maintainability.</p>
           <div className="p-notsure-qgrid">
             {[
-              'What exactly am I getting?',
-              'How will my data be handled?',
-              'What will it cost?',
-              'What happens if I need changes?',
-              'What is recurring?',
-              'What support will I receive?',
+              'What problem needs solving?',
+              'How will data be structured?',
+              'Which modules are required?',
+              'How will workflows evolve?',
+              'What infrastructure is needed?',
+              'How will updates be handled?',
             ].map((q, i) => (
               <div className="p-notsure-qitem" key={i}>
                 <div className="p-notsure-qicon">
@@ -545,7 +548,7 @@ const Products = () => {
             ))}
           </div>
           <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '20px' }}>
-            <button className="p-btn-discuss">Let's Discuss It &rarr;</button>
+            <Link to="/about" className="p-btn-discuss" style={{ textDecoration: 'none' }}>About Collaboration &rarr;</Link>
           </div>
         </div>
       </section>

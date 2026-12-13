@@ -5,18 +5,18 @@ import './SolutionDetail.css';
 
 const CustomSoftware = () => {
   useSEO({
-    title: 'Custom Software Development | Bespoke Business Software — PathMakers Technologies',
+    title: 'Custom Software Architecture & Showcase — PathMakers',
     description:
-      'PathMakers Technologies builds bespoke custom business software tailored exactly to your workflow. From custom software development to ERP and CRM systems — we build around your process, not against it.',
+      'Explore custom software engineering approaches developed through the PathMakers independent freelance collaboration to match real-world operational workflows.',
     canonical: 'https://pathmakerstech.in/solutions/custom-software',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       '@id': 'https://pathmakerstech.in/solutions/custom-software#webpage',
       url: 'https://pathmakerstech.in/solutions/custom-software',
-      name: 'Custom Software Development | PathMakers Technologies',
+      name: 'Custom Software Architecture — PathMakers',
       description:
-        'Bespoke custom software development and custom business software solutions in Tamil Nadu by PathMakers Technologies.',
+        'Custom software engineering showcase and workflow design approach from the PathMakers freelance collaboration.',
       breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -45,20 +45,19 @@ const CustomSoftware = () => {
       {/* Hero */}
       <section className="sd-hero">
         <div className="sd-hero-content">
-          <div className="sd-eyebrow">CUSTOM SOFTWARE DEVELOPMENT</div>
+          <div className="sd-eyebrow">PROJECT ARCHITECTURE — CUSTOM SOFTWARE</div>
           <h1 className="sd-title">
             Software Built Around<br />
-            <span className="sd-highlight">Your Business.</span>
+            <span className="sd-highlight">Real Workflows.</span>
           </h1>
           <p className="sd-desc">
-            Most software forces you to work the way it works. Custom business software is different —
-            it's bespoke software development that adapts to your exact workflow, your team structure,
-            and your operational needs. PathMakers Technologies builds custom software from the ground up
-            around what your business actually does.
+            Developed as part of the PathMakers freelance collaboration, our custom software projects
+            focused on adapting systems to actual operational needs, team structures, and daily
+            workflows rather than forcing manual workarounds.
           </p>
           <div className="sd-cta-row">
-            <Link to="/lets-build" className="sd-btn-primary">Start Your Project →</Link>
-            <Link to="/solutions" className="sd-btn-secondary">All Solutions</Link>
+            <Link to="/products" className="sd-btn-primary">Explore Project Showcase →</Link>
+            <Link to="/solutions" className="sd-btn-secondary">All Approaches</Link>
           </div>
         </div>
       </section>
@@ -69,29 +68,30 @@ const CustomSoftware = () => {
           <h2 className="sd-section-title">What Is Custom Software Development?</h2>
           <p className="sd-section-text">
             Custom software development is the process of designing, building and deploying software
-            specifically for a particular set of users, functions or business processes. Unlike off-the-shelf
-            solutions, bespoke software development means no unnecessary features, no workarounds, and no
-            compromise on how you run your business.
+            specifically for a particular set of users, functions or operational processes. Unlike
+            generic off-the-shelf tools, bespoke systems avoid unnecessary bloat and match the exact
+            workflow they are built to support.
           </p>
           <p className="sd-section-text">
-            PathMakers Technologies specialises in custom business software for small and mid-sized businesses
-            in Tamil Nadu and across India — from internal operational tools to complete ERP and CRM systems.
+            During the PathMakers collaboration, we gained practical experience designing internal
+            management tools, ERP modules, and CRM workflows tailored to small and mid-sized
+            organisations.
           </p>
         </div>
       </section>
 
-      {/* What We Build */}
+      {/* What Was Built */}
       <section className="sd-section sd-alt-bg">
         <div className="sd-section-inner">
-          <h2 className="sd-section-title">What We Build</h2>
+          <h2 className="sd-section-title">Areas Explored &amp; Built</h2>
           <div className="sd-grid">
             {[
-              { title: 'Internal Business Tools', desc: 'Software that manages your internal operations — from inventory to HR to approval workflows.' },
-              { title: 'ERP Systems', desc: 'Custom ERP software that connects your departments and gives you a real-time view of your business.' },
-              { title: 'CRM Software', desc: 'Custom CRM development that manages your customer relationships the way you actually work.' },
-              { title: 'Admin Dashboards', desc: 'Powerful, role-based dashboards for managing data, reports and business processes centrally.' },
-              { title: 'Business Portals', desc: 'Customer, vendor or partner portals that connect your stakeholders to your business data.' },
-              { title: 'Workflow Automation', desc: 'Automate multi-step business processes with rules, triggers and approvals built for your workflow.' },
+              { title: 'Internal Operations Tools', desc: 'Applications designed for internal workflows — covering records, inventory, and approval tracking.' },
+              { title: 'ERP Systems', desc: 'Modular ERP software connecting admissions, fees, attendance, and reporting in one system.' },
+              { title: 'CRM Workflows', desc: 'Support and policy tracking platforms structured around real client-management requirements.' },
+              { title: 'Admin Dashboards', desc: 'Role-based dashboards for managing structured data, operational summaries, and reports.' },
+              { title: 'Stakeholder Portals', desc: 'Web portals allowing students, clients, or staff to view relevant information securely.' },
+              { title: 'Workflow Automation', desc: 'Rule-based triggers and scheduled tasks designed to reduce repetitive manual entry.' },
             ].map((item, i) => (
               <div className="sd-card" key={i}>
                 <h3 className="sd-card-title">{item.title}</h3>
@@ -105,29 +105,32 @@ const CustomSoftware = () => {
       {/* Why Custom */}
       <section className="sd-section">
         <div className="sd-section-inner">
-          <h2 className="sd-section-title">Why Choose Custom Software?</h2>
+          <h2 className="sd-section-title">Core Principles Applied</h2>
           <ul className="sd-list">
-            <li>Your business process is the core of your competitive advantage — custom software protects it.</li>
-            <li>No monthly SaaS fees for features you don't use.</li>
-            <li>Ownership and control over your data and system architecture.</li>
-            <li>Scales with your business without being constrained by a vendor's roadmap.</li>
-            <li>Integrates with the tools and data you already have.</li>
+            <li>Understanding the operational problem before designing database schemas or screens.</li>
+            <li>Avoiding unnecessary complexity and unused features.</li>
+            <li>Maintaining clear control over data models and system architecture.</li>
+            <li>Building modular structures that remain easy to test and maintain.</li>
+            <li>Integrating cleanly with existing workflows and communication channels.</li>
           </ul>
           <p className="sd-section-text">
-            PathMakers Technologies takes a problem-first approach to custom software development.
-            We start by understanding your business before writing a single line of code.
+            PathMakers is maintained as a historical showcase of these practical implementations and
+            is no longer actively accepting new development projects.
           </p>
         </div>
       </section>
 
       {/* CTA */}
       <section className="sd-cta-section">
-        <h2 className="sd-cta-title">Ready to Build Your Custom Software?</h2>
+        <h2 className="sd-cta-title">Explore the Completed Project Showcase</h2>
         <p className="sd-cta-desc">
-          Tell us about your business and the problem you're trying to solve.
-          We'll help you find the right approach — custom or otherwise.
+          View practical software applications built during the PathMakers freelance collaboration,
+          or check the current initiative status.
         </p>
-        <Link to="/lets-build" className="sd-btn-primary">Let's Build →</Link>
+        <div className="sd-cta-row" style={{ justifyContent: 'center' }}>
+          <Link to="/products" className="sd-btn-primary">Explore Projects →</Link>
+          <Link to="/lets-build" className="sd-btn-secondary">Status &amp; Contact</Link>
+        </div>
       </section>
     </main>
   );

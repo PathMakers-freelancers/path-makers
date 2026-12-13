@@ -5,18 +5,18 @@ import './SolutionDetail.css';
 
 const BusinessAutomation = () => {
   useSEO({
-    title: 'Business Automation | Workflow Automation Software — PathMakers Technologies',
+    title: 'Business Process Automation Showcase — PathMakers',
     description:
-      'PathMakers Technologies builds business process automation and workflow automation software that reduces manual work, improves consistency, and frees your team to focus on what matters.',
+      'Explore workflow and business process automation approaches developed as part of the PathMakers freelance collaboration to reduce manual work and improve consistency.',
     canonical: 'https://pathmakerstech.in/solutions/business-automation',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       '@id': 'https://pathmakerstech.in/solutions/business-automation#webpage',
       url: 'https://pathmakerstech.in/solutions/business-automation',
-      name: 'Business Process Automation | PathMakers Technologies',
+      name: 'Business Process Automation — PathMakers',
       description:
-        'Business process automation and workflow automation software solutions by PathMakers Technologies in Tamil Nadu.',
+        'Business process automation patterns and engineering lessons from the PathMakers freelance collaboration.',
       breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -43,20 +43,19 @@ const BusinessAutomation = () => {
 
       <section className="sd-hero">
         <div className="sd-hero-content">
-          <div className="sd-eyebrow">BUSINESS PROCESS AUTOMATION</div>
+          <div className="sd-eyebrow">PROJECT ARCHITECTURE — PROCESS AUTOMATION</div>
           <h1 className="sd-title">
             Automate the Work<br />
             <span className="sd-highlight">That Repeats Itself.</span>
           </h1>
           <p className="sd-desc">
-            Business process automation and workflow automation software help your team stop doing
-            the same things over and over manually. PathMakers Technologies identifies the right
-            processes to automate in your business and builds the software that handles them —
-            reliably, consistently, and without human error.
+            Developed as part of the PathMakers freelance collaboration, our automation work
+            focused on identifying repetitive manual tasks and turning predictable processes into
+            reliable software workflows.
           </p>
           <div className="sd-cta-row">
-            <Link to="/lets-build" className="sd-btn-primary">Explore Automation →</Link>
-            <Link to="/solutions" className="sd-btn-secondary">All Solutions</Link>
+            <Link to="/products" className="sd-btn-primary">Explore Project Showcase →</Link>
+            <Link to="/solutions" className="sd-btn-secondary">All Approaches</Link>
           </div>
         </div>
       </section>
@@ -65,30 +64,28 @@ const BusinessAutomation = () => {
         <div className="sd-section-inner">
           <h2 className="sd-section-title">What Is Business Process Automation?</h2>
           <p className="sd-section-text">
-            Business process automation (BPA) is the use of software to execute recurring tasks or
-            processes that would otherwise require manual effort. It replaces repeated manual steps
-            with automated rules, triggers, and workflows — so your team spends time on work that
-            actually requires human judgment.
+            Business process automation (BPA) uses software to execute recurring tasks or workflows
+            that would otherwise require repetitive manual effort. It replaces repeated manual
+            steps with clear rules, triggers, and structured data pipelines.
           </p>
           <p className="sd-section-text">
-            Workflow automation software takes this further — it connects the different steps,
-            people, and systems in a process so that work flows from start to finish with minimal
-            manual intervention.
+            Workflow automation connects separate steps, roles, and tools in an operation so that
+            work progresses cleanly from start to finish with fewer manual handoffs and errors.
           </p>
         </div>
       </section>
 
       <section className="sd-section sd-alt-bg">
         <div className="sd-section-inner">
-          <h2 className="sd-section-title">Processes We Help Automate</h2>
+          <h2 className="sd-section-title">Automation Areas Implemented</h2>
           <div className="sd-grid">
             {[
-              { title: 'Approval Workflows', desc: 'Automate request, review and approval chains across teams — purchase orders, leave requests, document sign-offs.' },
-              { title: 'Data Entry & Reporting', desc: 'Replace manual data collection with automated capture and scheduled report generation.' },
-              { title: 'Notifications & Alerts', desc: 'Trigger automatic notifications via email, SMS or in-app when specific business conditions occur.' },
-              { title: 'Invoicing & Billing', desc: 'Automate the generation, sending and tracking of invoices, payments, and reminders.' },
-              { title: 'Inventory Management', desc: 'Automatic stock tracking, low-stock alerts, and reorder triggers based on real business rules.' },
-              { title: 'Customer Communication', desc: 'Automate follow-ups, confirmations, and status updates to customers at each stage of their journey.' },
+              { title: 'Approval Workflows', desc: 'Structured request, review, and approval chains across administrative and operational tasks.' },
+              { title: 'Data Entry & Reporting', desc: 'Replacing repetitive spreadsheet entry with validated forms and automated report summaries.' },
+              { title: 'Notifications & Alerts', desc: 'Triggering automatic notifications via email, SMS, or in-app alerts on key events.' },
+              { title: 'Fee & Billing Records', desc: 'Automating receipt generation, fee schedules, payment status tracking, and reminders.' },
+              { title: 'Record Synchronization', desc: 'Keeping student, client, and operational records aligned across connected modules.' },
+              { title: 'Stakeholder Updates', desc: 'Automated confirmations, reminders, and announcements for parents, students, and clients.' },
             ].map((item, i) => (
               <div className="sd-card" key={i}>
                 <h3 className="sd-card-title">{item.title}</h3>
@@ -103,24 +100,27 @@ const BusinessAutomation = () => {
         <div className="sd-section-inner">
           <h2 className="sd-section-title">What Should Not Be Automated</h2>
           <p className="sd-section-text">
-            Not every process benefits from automation. We'll help you identify what should be automated
-            and what should remain manual — because automating the wrong thing can create more problems
-            than it solves.
+            Not every task benefits from automation. A core lesson from our collaboration projects
+            was recognizing what should stay manual — because automating the wrong workflow creates
+            more friction than it removes.
           </p>
           <ul className="sd-list">
-            <li>Processes requiring empathy, complex human judgment, or relationship management.</li>
-            <li>Edge cases that happen too rarely to justify the cost of automation.</li>
-            <li>Anything that changes too frequently to be reliably codified.</li>
+            <li>Decisions requiring empathy, complex human judgment, or negotiation.</li>
+            <li>Rare edge cases that happen too infrequently to justify complex logic.</li>
+            <li>Rules that change constantly before they can be reliably codified.</li>
           </ul>
         </div>
       </section>
 
       <section className="sd-cta-section">
-        <h2 className="sd-cta-title">Ready to Automate Your Business?</h2>
+        <h2 className="sd-cta-title">Explore Completed Showcase Projects</h2>
         <p className="sd-cta-desc">
-          Tell us what your team does manually every day. We'll identify what's worth automating and how.
+          See how workflow automation was applied across real systems like Vidhai ERP and Insurance CRM.
         </p>
-        <Link to="/lets-build" className="sd-btn-primary">Let's Build →</Link>
+        <div className="sd-cta-row" style={{ justifyContent: 'center' }}>
+          <Link to="/products" className="sd-btn-primary">Explore Projects →</Link>
+          <Link to="/lets-build" className="sd-btn-secondary">Status &amp; Contact</Link>
+        </div>
       </section>
     </main>
   );

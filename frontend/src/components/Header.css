@@ -1,10 +1,10 @@
 .header {
   height: var(--header-height);
   border-bottom: 1px solid var(--border-light);
-  background: rgba(250, 249, 246, 0.8);
+  background: rgba(250, 249, 246, 0.85);
   backdrop-filter: blur(10px);
   position: fixed;
-  top: 0;
+  top: var(--banner-height, 34px);
   left: 0;
   width: 100%;
   z-index: 100;
@@ -12,7 +12,7 @@
 }
 
 .header.scrolled {
-  top: 20px;
+  top: calc(var(--banner-height, 34px) + 12px);
   left: 50%;
   transform: translateX(-50%);
   width: 90%;
@@ -323,11 +323,11 @@
 
 @media (max-width: 768px) {
   .header {
-    height: 58px;
+    height: 56px;
   }
 
   .header.scrolled {
-    top: 10px;
+    top: calc(var(--banner-height, 30px) + 8px);
     height: 46px;
     width: 92%;
     border-radius: 50px;
@@ -366,7 +366,7 @@
 
 @media (max-width: 480px) {
   .header.scrolled {
-    top: 8px;
+    top: calc(var(--banner-height, 30px) + 6px);
     height: 42px;
     width: 94%;
   }
@@ -450,4 +450,14 @@
 .mobile-menu-whatsapp svg {
   flex-shrink: 0;
   color: #25D366;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header {
+    top: 48px;
+  }
+
+  .header.scrolled {
+    top: 56px;
+  }
 }

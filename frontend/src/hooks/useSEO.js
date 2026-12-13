@@ -4,7 +4,7 @@
  *
  * Usage:
  *   useSEO({
- *     title: 'Page Title | PathMakers Technologies',
+ *     title: 'Page Title | PathMakers',
  *     description: 'Meta description …',
  *     canonical: 'https://pathmakerstech.in/about',
  *     structuredData: { "@context": "…", … }
@@ -14,7 +14,7 @@
 import { useEffect } from 'react';
 
 const SITE_URL = 'https://pathmakerstech.in';
-const SITE_NAME = 'PathMakers Technologies';
+const SITE_NAME = 'PathMakers';
 const DEFAULT_IMAGE = `${SITE_URL}/pmlogo.png`;
 
 export default function useSEO({
@@ -92,7 +92,7 @@ export default function useSEO({
 
     // ── Cleanup on unmount ─────────────────────────────────────────────────
     return () => {
-      document.title = `${SITE_NAME} | Custom Software Development Company`;
+      document.title = `${SITE_NAME} | Independent Freelance Software Project Showcase`;
       const robotsMeta = document.querySelector('meta[name="robots"]');
       if (robotsMeta) robotsMeta.setAttribute('content', 'index,follow');
     };

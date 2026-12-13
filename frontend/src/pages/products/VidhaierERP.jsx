@@ -5,9 +5,9 @@ import '../solutions/SolutionDetail.css';
 
 const VidhaierERP = () => {
   useSEO({
-    title: 'Vidhai ERP | School Management Software & School ERP in Tamil Nadu — PathMakers',
+    title: 'Vidhai ERP | School Management Software Showcase — PathMakers',
     description:
-      'Vidhai ERP is a school ERP software by PathMakers Technologies designed for schools in Tamil Nadu. Manage admissions, students, attendance, fees, examinations, and communication in one connected school management system.',
+      'Vidhai ERP is a school management software project developed as part of the PathMakers freelance collaboration, covering admissions, students, attendance, fees, examinations, and communication.',
     canonical: 'https://pathmakerstech.in/products/vidhai-erp',
     structuredData: {
       '@context': 'https://schema.org',
@@ -16,9 +16,9 @@ const VidhaierERP = () => {
           '@type': 'WebPage',
           '@id': 'https://pathmakerstech.in/products/vidhai-erp#webpage',
           url: 'https://pathmakerstech.in/products/vidhai-erp',
-          name: 'Vidhai ERP | School Management Software by PathMakers Technologies',
+          name: 'Vidhai ERP | School Management Software Showcase — PathMakers',
           description:
-            'Vidhai ERP is a school ERP software and school management system built for schools in Tamil Nadu by PathMakers Technologies.',
+            'Project showcase for Vidhai ERP, a school management system developed as part of the PathMakers independent freelance collaboration.',
           breadcrumb: {
             '@type': 'BreadcrumbList',
             itemListElement: [
@@ -32,17 +32,12 @@ const VidhaierERP = () => {
         {
           '@type': 'SoftwareApplication',
           name: 'Vidhai ERP',
-          applicationCategory: 'BusinessApplication',
+          applicationCategory: 'EducationalApplication',
           operatingSystem: 'Web',
           url: 'https://vidhaierp.pathmakerstech.in/',
           description:
-            'Vidhai ERP is a school management software and school ERP system for schools in Tamil Nadu, covering admissions, students, attendance, fees, examinations, transport, and communication.',
-          offers: {
-            '@type': 'Offer',
-            seller: { '@id': 'https://pathmakerstech.in/#organization' },
-          },
-          author: { '@id': 'https://pathmakerstech.in/#organization' },
-          keywords: 'school ERP software, school management software, school ERP Tamil Nadu, school ERP Namakkal',
+            'A practical school management software solution developed to address admissions, students, attendance, fees, examinations, transport, and parent communication.',
+          keywords: 'Vidhai ERP, school ERP software, school management system showcase, PathMakers project',
         },
       ],
     },
@@ -73,16 +68,16 @@ const VidhaierERP = () => {
 
       <section className="sd-hero">
         <div className="sd-hero-content">
-          <div className="sd-eyebrow">SCHOOL ERP SOFTWARE</div>
+          <div className="sd-eyebrow">PROJECT SHOWCASE — SCHOOL ERP SOFTWARE</div>
           <h1 className="sd-title">
             Vidhai ERP —<br />
             <span className="sd-highlight">School Management Made Simple.</span>
           </h1>
           <p className="sd-desc">
-            Vidhai ERP is a school management software built specifically for schools in Tamil Nadu.
-            It brings admissions, students, staff, attendance, fees, examinations, and communication
-            into one connected school ERP system — so school administrators can focus on education,
-            not paperwork.
+            A practical software solution developed as part of the PathMakers freelance
+            collaboration to address real-world school administration requirements. It brings
+            admissions, students, staff, attendance, fees, examinations, and communication into one
+            connected system.
           </p>
           <div className="sd-cta-row">
             <a
@@ -91,9 +86,9 @@ const VidhaierERP = () => {
               rel="noopener noreferrer"
               className="sd-btn-primary"
             >
-              Explore Vidhai ERP →
+              Visit Live Application &rarr;
             </a>
-            <Link to="/lets-build" className="sd-btn-secondary">Talk to Us</Link>
+            <Link to="/products" className="sd-btn-secondary">Explore All Projects</Link>
           </div>
         </div>
       </section>
@@ -102,15 +97,15 @@ const VidhaierERP = () => {
         <div className="sd-section-inner">
           <h2 className="sd-section-title">What Is Vidhai ERP?</h2>
           <p className="sd-section-text">
-            Vidhai ERP is a school ERP software product developed by PathMakers Technologies,
-            designed for schools in Tamil Nadu. As a complete school management system, it addresses
-            the daily operational challenges schools face — from managing student records to tracking
-            fees to coordinating staff — all from a single platform accessible from any device.
+            Vidhai ERP is a school ERP software application developed as part of the PathMakers
+            freelance collaboration. As a complete school management system, it addresses daily
+            operational challenges — from managing student records to tracking fees to coordinating
+            staff — all from a single browser-accessible platform.
           </p>
           <p className="sd-section-text">
-            Unlike generic ERP systems, Vidhai ERP is built around how schools in Tamil Nadu
-            actually operate. It is configurable — you choose the modules that match your school's
-            size and needs.
+            Built around practical administrative workflows observed in regional schools, Vidhai ERP
+            uses a modular structure so institutions can enable only the modules that match their
+            size and operational needs.
           </p>
         </div>
       </section>
@@ -148,49 +143,49 @@ const VidhaierERP = () => {
 
       <section className="sd-section sd-alt-bg">
         <div className="sd-section-inner">
-          <h2 className="sd-section-title">Flexible Access Models</h2>
+          <h2 className="sd-section-title">Supported Access Architecture</h2>
           <p className="sd-section-text">
-            Vidhai ERP is available through two access models:
+            Vidhai ERP was designed to support two flexible usage models:
           </p>
           <div className="sd-grid sd-grid-2">
             <div className="sd-card sd-card-highlight">
-              <h3 className="sd-card-title">Subscription</h3>
+              <h3 className="sd-card-title">Subscription Model</h3>
               <p className="sd-card-desc">
-                Annual access to Vidhai ERP with the modules your school needs. Ideal for schools
-                that want to start with a lower upfront cost and scale over time.
+                Periodic access configured around selected school modules, designed for institutions
+                starting with a lower initial commitment.
               </p>
             </div>
             <div className="sd-card sd-card-highlight">
-              <h3 className="sd-card-title">Lifetime Access</h3>
+              <h3 className="sd-card-title">Lifetime Access Model</h3>
               <p className="sd-card-desc">
-                One-time purchase for permanent usage rights to the selected configuration of Vidhai ERP.
-                Ideal for schools making a long-term investment.
+                One-time usage arrangement for permanent rights to the selected configuration of
+                Vidhai ERP for long-term institutional deployment.
               </p>
             </div>
           </div>
           <p className="sd-section-text" style={{ marginTop: '1.5rem' }}>
-            Both models include setup, configuration, and initial training. Full details will be
-            discussed before you proceed.
+            Note: PathMakers is maintained as a historical project showcase and is no longer
+            accepting new custom software development projects.
           </p>
         </div>
       </section>
 
       <section className="sd-cta-section">
-        <h2 className="sd-cta-title">Interested in Vidhai ERP for Your School?</h2>
+        <h2 className="sd-cta-title">Explore the Vidhai ERP Implementation</h2>
         <p className="sd-cta-desc">
-          Tell us about your school and we'll walk you through what Vidhai ERP can do for you —
-          no pressure, just a clear conversation.
+          View the live Vidhai ERP application or review the current status and general contact
+          information for existing showcased software.
         </p>
-        <div className="sd-cta-row">
+        <div className="sd-cta-row" style={{ justifyContent: 'center' }}>
           <a
             href="https://vidhaierp.pathmakerstech.in/"
             target="_blank"
             rel="noopener noreferrer"
             className="sd-btn-primary"
           >
-            Visit Vidhai ERP →
+            Visit Live Application &rarr;
           </a>
-          <Link to="/lets-build" className="sd-btn-secondary">Contact Us</Link>
+          <Link to="/lets-build" className="sd-btn-secondary">Status &amp; Contact</Link>
         </div>
       </section>
     </main>

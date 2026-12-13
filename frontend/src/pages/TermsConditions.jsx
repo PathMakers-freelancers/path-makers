@@ -5,16 +5,16 @@ import './PrivacyPolicy.css'; // Shared styling with Privacy Policy for visual c
 
 const TermsConditions = () => {
   useSEO({
-    title: 'Terms & Conditions — PathMakers Technologies',
+    title: 'Terms & Conditions — PathMakers',
     description:
-      'Read the Terms & Conditions governing your use of PathMakers Technologies website, products, software development services, and technology solutions.',
+      'Read the Terms & Conditions governing your use of the PathMakers independent freelance software project showcase and historical applications.',
     canonical: 'https://pathmakerstech.in/terms',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
-      name: 'Terms & Conditions — PathMakers Technologies',
+      name: 'Terms & Conditions — PathMakers',
       url: 'https://pathmakerstech.in/terms',
-      description: 'Terms & Conditions of PathMakers Technologies.',
+      description: 'Terms & Conditions for the PathMakers independent freelance software project showcase.',
     },
   });
 
@@ -28,36 +28,36 @@ const TermsConditions = () => {
       num: '1',
       title: 'Acceptance of These Terms',
       paragraphs: [
-        'These Terms & Conditions govern your access to and use of the PathMakers website, products, software, services and related offerings.',
-        'By accessing our website, purchasing a product, requesting a service or entering into an agreement with PathMakers, you agree to comply with these Terms & Conditions and any additional terms applicable to the specific product or service.',
+        'These Terms & Conditions govern your access to and use of the PathMakers website, showcased project pages, and legacy software applications.',
+        'By accessing this website or using any existing project implementation associated with PathMakers, you agree to comply with these Terms & Conditions and any specific written terms applicable to that project.',
       ],
     },
     {
       id: 'section-2',
       num: '2',
-      title: 'About PathMakers',
+      title: 'About PathMakers & Historical Status',
       paragraphs: [
-        'PathMakers Technologies provides software products, custom software development, website development, automation, technology solutions, consulting and related digital services.',
-        'The specific scope of any product or service will depend on the applicable product description, quotation, proposal, statement of work, order or separate agreement.',
+        'IMPORTANT NOTICE: PathMakers originated as an independent freelance technology collaboration during our academic years, focused on practical learning through real-world software development projects. It was not established as an incorporated company or registered business entity.',
+        'PathMakers is maintained as a historical showcase of projects developed through that independent freelance collaboration. The initiative is no longer actively accepting new development projects.',
       ],
     },
     {
       id: 'section-3',
       num: '3',
-      title: 'Our Products',
+      title: 'Showcased Software Projects',
       paragraphs: [
-        'PathMakers may offer ready-to-use software products through subscription-based access, lifetime access or other licensing models specified for the relevant product.',
-        'Product features, user limits, duration, configuration, support, updates and other inclusions may differ between products and packages.',
+        'Software showcased on this website includes systems built during the PathMakers freelance collaboration, such as Vidhai ERP, Insurance CRM, and FeatherLMS.',
+        'Features, configurations, usage rights, and support arrangements for any previously delivered software are governed strictly by the specific project agreements made for those deployments.',
       ],
     },
     {
       id: 'section-4',
       num: '4',
-      title: 'Product Licensing and Usage',
+      title: 'Licensing and Usage Rights',
       paragraphs: [
-        'Purchasing or subscribing to a PathMakers product provides you with the usage rights specifically granted for that product and selected configuration, and does not transfer ownership of the underlying software.',
-        'Unless expressly agreed otherwise in a separate written agreement, the source code, architecture, design system, proprietary logic, underlying technology, intellectual property and developer rights remain with PathMakers Technologies.',
-        'You may not copy, resell, redistribute, reverse engineer, reproduce, modify for unauthorised commercial redistribution or otherwise exploit PathMakers software beyond the rights granted to you.',
+        'Using or licensing an existing PathMakers software application provides only the usage rights specifically agreed for that deployment and configuration, and does not transfer ownership of the underlying codebase unless expressly stated in writing.',
+        'Unless expressly agreed otherwise in a separate written agreement, the underlying architecture, design system, proprietary modules, and reusable code remain with PathMakers contributors.',
+        'You may not copy, resell, redistribute, reverse engineer, reproduce, or exploit showcased software beyond the rights expressly granted.',
       ],
     },
     {
@@ -198,10 +198,9 @@ const TermsConditions = () => {
       num: '19',
       title: 'Changes to These Terms',
       paragraphs: [
-        'PathMakers Technologies reserves the right to modify, update or replace these Terms & Conditions at any time to reflect changes in our services, products, business practices, technology or legal requirements.',
+        'PathMakers reserves the right to modify, update or replace these Terms & Conditions at any time to reflect changes in website content, showcased applications, technology or legal requirements.',
         'The updated version will be published on this page with a revised Last Updated date.',
-        'Where a change materially affects existing clients or users and notification is reasonably required, we will notify the affected parties through email, account notifications, website notices or another reasonable communication method.',
-        'Continued use of the website or applicable services after the updated Terms become effective constitutes acceptance of the updated Terms to the extent permitted by applicable law.',
+        'Continued use of this website or applicable existing applications after the updated Terms become effective constitutes acceptance of the updated Terms to the extent permitted by applicable law.',
       ],
     },
     {
@@ -210,7 +209,7 @@ const TermsConditions = () => {
       title: 'Governing Law and Jurisdiction',
       paragraphs: [
         'These Terms & Conditions shall be governed by and interpreted in accordance with the applicable laws of India.',
-        'Any dispute arising from these Terms or the services provided by PathMakers shall be subject to the jurisdiction of the courts having appropriate jurisdiction as specified by the final legal version of these Terms.',
+        'Any dispute arising from these Terms or showcased applications shall be subject to the courts having appropriate jurisdiction under applicable Indian law.',
       ],
     },
     {
@@ -218,7 +217,7 @@ const TermsConditions = () => {
       num: '21',
       title: 'Contact',
       paragraphs: [
-        'If you have questions regarding these Terms & Conditions, a product, service, payment, licence, support matter or any other contractual issue, you may contact PathMakers Technologies through the official contact details provided on our website.',
+        'If you have questions regarding these Terms & Conditions or an existing showcased application, you may contact PathMakers through the general contact details provided on this website.',
       ],
     },
   ];
@@ -244,14 +243,14 @@ const TermsConditions = () => {
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                 <polyline points="14 2 14 8 20 8"></polyline>
               </svg>
-              <strong>PathMakers Technologies</strong>
+              <strong>PathMakers (Independent Freelance Collaboration)</strong>
             </div>
             <div className="legal-meta-item">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <circle cx="12" cy="12" r="10"></circle>
                 <polyline points="12 6 12 12 16 14"></polyline>
               </svg>
-              <span>Last Updated: October 4, 2026</span>
+              <span>Last Updated: December 13, 2026</span>
             </div>
           </div>
         </div>
@@ -281,7 +280,7 @@ const TermsConditions = () => {
                         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                         <polyline points="22,6 12,13 2,6"></polyline>
                       </svg>
-                      Contact PathMakers Legal Team
+                      General Contact Details
                     </div>
                     <div className="legal-contact-grid">
                       <div className="legal-contact-item">
@@ -292,8 +291,8 @@ const TermsConditions = () => {
                           </svg>
                         </div>
                         <div className="legal-contact-info">
-                          <strong>Address</strong>
-                          <p>P.Velur, Namakkal District, Tamil Nadu, India</p>
+                          <strong>Region</strong>
+                          <p>Namakkal District, Tamil Nadu, India</p>
                         </div>
                       </div>
                       <div className="legal-contact-item">
@@ -304,8 +303,8 @@ const TermsConditions = () => {
                           </svg>
                         </div>
                         <div className="legal-contact-info">
-                          <strong>Email Us</strong>
-                          <p>noreply.pathmakers@gmail.com</p>
+                          <strong>Email</strong>
+                          <p><a href="mailto:noreply.pathmakers@gmail.com">noreply.pathmakers@gmail.com</a></p>
                         </div>
                       </div>
                       <div className="legal-contact-item">
@@ -315,8 +314,8 @@ const TermsConditions = () => {
                           </svg>
                         </div>
                         <div className="legal-contact-info">
-                          <strong>Call Us</strong>
-                          <p>+91 7200754566</p>
+                          <strong>Phone</strong>
+                          <p><a href="tel:+919994830372">+91 9994830372</a></p>
                         </div>
                       </div>
                     </div>

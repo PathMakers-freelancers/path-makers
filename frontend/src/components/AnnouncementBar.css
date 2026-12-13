@@ -1,0 +1,119 @@
+.announcement-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 100vw;
+  height: var(--banner-height, 34px);
+  background: linear-gradient(90deg, #0b1019 0%, #141c2c 50%, #0b1019 100%);
+  border-bottom: 1px solid rgba(200, 150, 78, 0.35);
+  color: #f4f2f0;
+  z-index: 120;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+}
+
+.announcement-viewport {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.announcement-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: announcementMarquee 42s linear infinite;
+}
+
+.announcement-bar:hover .announcement-track,
+.announcement-bar:focus-within .announcement-track {
+  animation-play-state: paused;
+}
+
+.announcement-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.announcement-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-right: 48px;
+  white-space: nowrap;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+  color: rgba(244, 242, 240, 0.92);
+}
+
+.announcement-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d4af37;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.65);
+  flex-shrink: 0;
+}
+
+@keyframes announcementMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .announcement-item {
+    font-size: 0.7rem;
+    padding-right: 36px;
+    gap: 8px;
+  }
+
+  .announcement-track {
+    animation-duration: 34s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announcement-bar {
+    height: auto;
+    min-height: var(--banner-height, 34px);
+    padding: 6px 16px;
+  }
+
+  .announcement-viewport {
+    justify-content: center;
+  }
+
+  .announcement-track {
+    animation: none;
+    transform: none;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .announcement-group--duplicate {
+    display: none;
+  }
+
+  .announcement-group .announcement-item[aria-hidden="true"] {
+    display: none;
+  }
+
+  .announcement-item {
+    white-space: normal;
+    text-align: center;
+    padding-right: 0;
+    justify-content: center;
+    line-height: 1.4;
+  }
+}

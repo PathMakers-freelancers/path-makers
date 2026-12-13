@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import useSEO from '../hooks/useSEO';
 import './Solutions.css';
 import heroBgImage from '../assets/solutions-hero-bg.png';
@@ -22,18 +23,18 @@ const Solutions = () => {
   const [hasInteracted, setHasInteracted] = useState(false);
 
   useSEO({
-    title: 'Solutions | Custom Software, Web Apps, Mobile Apps & Business Automation — PathMakers',
+    title: 'Solutions & Architecture | Custom Software, Web, Mobile & Automation — PathMakers',
     description:
-      'PathMakers Technologies delivers custom software development, web application development, mobile app development, and business process automation solutions for businesses in Tamil Nadu and across India.',
+      'Explore software engineering approaches from the PathMakers independent freelance collaboration across custom software, web applications, mobile apps, and business process automation.',
     canonical: 'https://pathmakerstech.in/solutions',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       '@id': 'https://pathmakerstech.in/solutions#webpage',
       url: 'https://pathmakerstech.in/solutions',
-      name: 'Software Solutions by PathMakers Technologies',
+      name: 'Software Approaches & Architecture — PathMakers',
       description:
-        'Custom software development, web application development, mobile app development, business automation, ERP and CRM solutions by PathMakers Technologies.',
+        'Architecture and engineering approaches showcased from the PathMakers freelance collaboration across web, mobile, automation, and custom software.',
       isPartOf: { '@id': 'https://pathmakerstech.in/#website' },
     },
   });
@@ -298,33 +299,36 @@ const Solutions = () => {
             
             <div className="hero-content" style={{ maxWidth: '650px', textAlign: 'left', margin: '0', paddingTop: '0' }}>
               <div className="breadcrumb" style={{ letterSpacing: '0.15em', fontSize: '0.75rem', color: 'rgba(255,255,255,0.6)', marginBottom: '15px', fontWeight: 600 }}>
-                IDEAS / TECHNOLOGY / <span style={{ color: '#D4AF37' }}>SOLUTIONS</span>
+                WORKFLOWS / ENGINEERING / <span style={{ color: '#D4AF37' }}>APPROACHES</span>
               </div>
               
               <h1 className="hero-title" style={{ textTransform: 'uppercase', fontSize: '4.2rem', lineHeight: '1.05', margin: '0 0 15px', color: '#fff', fontWeight: 800 }}>
-                YOUR BUSINESS<br />
-                HAS A PROBLEM.
+                SOLVING REAL<br />
+                WORKFLOW PROBLEMS.
               </h1>
               
               <h2 className="hero-subtitle" style={{ color: 'rgba(255, 255, 255, 0.95)', fontSize: '2.1rem', fontWeight: 400, letterSpacing: '0', marginBottom: '30px', maxWidth: '100%', lineHeight: '1.2', textTransform: 'none' }}>
-                The solution doesn't have to<br />
-                become another one.
+                Practical software shaped<br />
+                around actual operations.
               </h2>
               
               <p style={{ maxWidth: '100%', fontSize: '1.1rem', lineHeight: '1.6', color: 'rgba(255,255,255,0.85)', marginBottom: '15px', fontWeight: 400 }}>
-                Technology is useful only when it makes your business <span className="gold-text animated-word" style={{ display: 'inline-block', fontWeight: 700 }} key={heroWord}>{heroWord}.</span>
+                Technology is useful only when it makes workflows <span className="gold-text animated-word" style={{ display: 'inline-block', fontWeight: 700 }} key={heroWord}>{heroWord}.</span>
               </p>
               
               <p style={{ maxWidth: '85%', fontSize: '0.95rem', lineHeight: '1.6', color: 'rgba(255,255,255,0.6)', marginBottom: '40px' }}>
-                We understand how your business works first, then determine<br/>what should be built, automated, connected or improved.
+                Developed as part of the PathMakers freelance collaboration — understanding how operations<br/>work first, then determining what should be built, automated, connected or improved.
               </p>
               
               <div className="hero-actions" style={{ justifyContent: 'flex-start', marginTop: '0', gap: '20px' }}>
-                <a href="#four-ways" className="btn-primary" style={{ background: 'linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%)', color: '#000', fontWeight: 700, borderColor: 'transparent', padding: '14px 32px', borderRadius: '6px' }}>Get Started</a>
-                <a href="https://wa.me/917200754566?text=Hello%20PathMakers%20and%20Team%2C%20I%20would%20like%20to%20Connect%20for%20a%20projects%20discussion." target="_blank" rel="noopener noreferrer" className="btn-outline" style={{ color: '#fff', borderColor: 'rgba(212,175,55,0.5)', padding: '14px 32px', borderRadius: '6px', fontWeight: 500, display: 'flex', alignItems: 'center', gap: '8px' }}>
-                  Book a call &rarr;
-                </a>
+                <a href="#four-ways" className="btn-primary" style={{ background: 'linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%)', color: '#000', fontWeight: 700, borderColor: 'transparent', padding: '14px 32px', borderRadius: '6px' }}>Explore Approaches</a>
+                <Link to="/products" className="btn-outline" style={{ color: '#fff', borderColor: 'rgba(212,175,55,0.5)', padding: '14px 32px', borderRadius: '6px', fontWeight: 500, display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}>
+                  Explore Projects &rarr;
+                </Link>
               </div>
+              <p className="status-micro-note status-micro-note--light" style={{ display: 'flex', marginTop: '16px' }}>
+                Currently not accepting new projects.
+              </p>
             </div>
 
           </div>
@@ -454,7 +458,7 @@ const Solutions = () => {
                  Reduce repetitive work by allowing systems to handle predictable processes automatically.
                </p>
                <div>
-                 <button style={{ background: 'linear-gradient(135deg, #B98031 0%, #E8BC6E 50%, #B98031 100%)', color: '#fff', border: 'none', padding: '8px 20px', borderRadius: '30px', fontWeight: 600, cursor: 'pointer', fontSize: '0.75rem', boxShadow: '0 4px 15px rgba(185,128,49,0.3)' }}>Explore Solution &rarr;</button>
+                 <Link to="/solutions/business-automation" style={{ background: 'linear-gradient(135deg, #B98031 0%, #E8BC6E 50%, #B98031 100%)', color: '#fff', border: 'none', padding: '8px 20px', borderRadius: '30px', fontWeight: 600, cursor: 'pointer', fontSize: '0.75rem', boxShadow: '0 4px 15px rgba(185,128,49,0.3)', textDecoration: 'none', display: 'inline-block' }}>Explore Implementation &rarr;</Link>
                </div>
              </div>
              
@@ -641,7 +645,18 @@ const Solutions = () => {
                  </div>
                  
                  <div style={{ position: 'absolute', bottom: 0, left: 0, opacity: activeTab !== 'Intro' ? 1 : 0, transition: 'opacity 0.5s ease' }}>
-                   <button style={{ background: 'linear-gradient(135deg, #B98031 0%, #E8BC6E 50%, #B98031 100%)', color: '#fff', border: 'none', padding: '12px 28px', borderRadius: '30px', fontWeight: 600, cursor: 'pointer', fontSize: '0.9rem', boxShadow: '0 4px 15px rgba(185,128,49,0.3)' }}>Explore This Solution &rarr;</button>
+                   <Link
+                     to={
+                       activeTab === 'Build'
+                         ? '/solutions/custom-software'
+                         : activeTab === 'Experience'
+                           ? '/solutions/web-applications'
+                           : '/solutions/business-automation'
+                     }
+                     style={{ background: 'linear-gradient(135deg, #B98031 0%, #E8BC6E 50%, #B98031 100%)', color: '#fff', border: 'none', padding: '12px 28px', borderRadius: '30px', fontWeight: 600, cursor: 'pointer', fontSize: '0.9rem', boxShadow: '0 4px 15px rgba(185,128,49,0.3)', textDecoration: 'none', display: 'inline-block' }}
+                   >
+                     Explore Implementation &rarr;
+                   </Link>
                  </div>
               </div>
 
@@ -746,9 +761,9 @@ const Solutions = () => {
                   Sometimes the right solution is an <br/>existing product. Sometimes it is a small <br/>improvement. Sometimes it is an <br/>integration. And sometimes a new <br/>system really is necessary.
                 </p>
                 <div style={{ display: 'flex', justifyContent: 'flex-start' }}>
-                  <button style={{ background: 'linear-gradient(135deg, #B98031 0%, #E8BC6E 50%, #B98031 100%)', color: '#fff', border: 'none', padding: '12px 28px', borderRadius: '30px', fontWeight: 600, cursor: 'pointer', fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 4px 15px rgba(185,128,49,0.3)' }}>
-                    Tell Us What You Already Have &rarr;
-                  </button>
+                  <Link to="/products" style={{ background: 'linear-gradient(135deg, #B98031 0%, #E8BC6E 50%, #B98031 100%)', color: '#fff', border: 'none', padding: '12px 28px', borderRadius: '30px', fontWeight: 600, cursor: 'pointer', fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 4px 15px rgba(185,128,49,0.3)', textDecoration: 'none' }}>
+                    Explore Showcased Projects &rarr;
+                  </Link>
                 </div>
               </div>
             </div>
@@ -896,9 +911,9 @@ const Solutions = () => {
             <p style={{ fontSize: '0.9rem', color: '#4B5563', lineHeight: '1.5', marginBottom: '30px' }}>
               Before deciding what technology to use, we look at how the business currently works.
             </p>
-            <button style={{ background: 'linear-gradient(90deg, #B98031, #D4AF37)', color: '#fff', border: 'none', padding: '12px 25px', borderRadius: '30px', fontWeight: 600, fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', width: 'fit-content', boxShadow: '0 8px 15px rgba(212,175,55,0.2)' }}>
-              See Our Decision Process <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-            </button>
+            <a href="#cost-breakdown" style={{ background: 'linear-gradient(90deg, #B98031, #D4AF37)', color: '#fff', border: 'none', padding: '12px 25px', borderRadius: '30px', fontWeight: 600, fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', width: 'fit-content', boxShadow: '0 8px 15px rgba(212,175,55,0.2)', textDecoration: 'none' }}>
+              See Project Scope Breakdown <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
           </div>
 
           {/* Right Side: Flow Chart */}
@@ -941,7 +956,7 @@ const Solutions = () => {
 
 
       {/* 14 - Cost / Scope (Animated Sticky Section) */}
-      <section className="s-cost-section" ref={investmentScrollRef} style={{ position: 'relative', width: '100%', height: isMobile ? '350vh' : '550vh', background: '#FDFBF7' }}>
+      <section id="cost-breakdown" className="s-cost-section" ref={investmentScrollRef} style={{ position: 'relative', width: '100%', height: isMobile ? '350vh' : '550vh', background: '#FDFBF7' }}>
         <div style={getInvestmentStickyContainerStyle()}>
           {/* Gradient Overlay for Left Side */}
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to right, #FDFBF7 40%, rgba(253,251,247,0.95) 65%, transparent 100%)' }}></div>
@@ -990,9 +1005,9 @@ const Solutions = () => {
                 </div>
               </div>
               
-              <button style={{ background: 'linear-gradient(90deg, #B98031, #D4AF37)', color: '#fff', border: 'none', padding: '14px 28px', borderRadius: '40px', fontWeight: 600, fontSize: '0.9rem', cursor: 'pointer', display: isMobile ? 'none' : 'flex', alignItems: 'center', gap: '10px', boxShadow: '0 10px 20px rgba(212,175,55,0.3)' }}>
-                Discuss Your Requirement &rarr;
-              </button>
+              <Link to="/lets-build" style={{ background: 'linear-gradient(90deg, #B98031, #D4AF37)', color: '#fff', border: 'none', padding: '14px 28px', borderRadius: '40px', fontWeight: 600, fontSize: '0.9rem', cursor: 'pointer', display: isMobile ? 'none' : 'inline-flex', alignItems: 'center', gap: '10px', boxShadow: '0 10px 20px rgba(212,175,55,0.3)', textDecoration: 'none' }}>
+                Status &amp; Contact &rarr;
+              </Link>
 
               {isMobile && (
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', justifyContent: 'center', margin: '8px 0 10px', width: '100%', zIndex: 10 }}>
@@ -1236,25 +1251,25 @@ const Solutions = () => {
           
           {/* Left Content */}
           <div style={{ maxWidth: '600px' }}>
-            <div style={{ fontSize: '0.65rem', fontWeight: 700, letterSpacing: '0.15em', color: '#6B7280', textTransform: 'uppercase', marginBottom: '10px' }}>LET'S BUILD TOGETHER</div>
+            <div style={{ fontSize: '0.65rem', fontWeight: 700, letterSpacing: '0.15em', color: '#6B7280', textTransform: 'uppercase', marginBottom: '10px' }}>PROJECT ARCHIVE &amp; STATUS</div>
             <h2 style={{ fontSize: 'clamp(1.5rem, 2.5vw, 1.85rem)', fontWeight: 800, color: '#111827', marginBottom: '15px', lineHeight: '1.2' }}>
-              YOU DON'T NEED MORE SOFTWARE.<br/>
-              <span style={{ color: '#B98031' }}>YOU NEED THE RIGHT SOLUTION.</span>
+              HISTORICAL SHOWCASE.<br/>
+              <span style={{ color: '#B98031' }}>PRACTICAL SOLUTIONS.</span>
             </h2>
             <p style={{ color: '#4B5563', fontSize: '0.9rem', lineHeight: '1.5', marginBottom: '15px', fontWeight: 500 }}>
-              Tell us what's happening in your business, what isn't working,<br/>and where you want to go.
+              PathMakers is maintained as a historical showcase of software solutions developed through an independent freelance collaboration during our academic years.
             </p>
             <p style={{ color: '#4B5563', fontSize: '0.9rem', lineHeight: '1.5', marginBottom: '30px', fontWeight: 500 }}>
-              We'll help you understand what can be improved, what can be automated,<br/>what should be connected, what should be built — and what doesn't need<br/>to be built at all.
+              The initiative is no longer actively accepting new development projects. Explore our completed implementations or review the initiative background.
             </p>
             <div style={{ display: 'flex', gap: '15px', flexWrap: 'wrap' }}>
-              <button style={{ background: 'linear-gradient(90deg, #B98031, #D4AF37)', color: '#fff', border: 'none', padding: '12px 25px', borderRadius: '40px', fontWeight: 600, fontSize: '0.9rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 10px 20px rgba(212,175,55,0.3)' }}>
-                Let's Build &rarr;
-              </button>
-              <button style={{ background: '#FDFBF7', color: '#111827', border: '1px solid rgba(212,175,55,0.4)', padding: '12px 25px', borderRadius: '40px', fontWeight: 600, fontSize: '0.9rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 8px 15px rgba(0,0,0,0.03)' }}>
+              <Link to="/products" style={{ background: 'linear-gradient(90deg, #B98031, #D4AF37)', color: '#fff', border: 'none', padding: '12px 25px', borderRadius: '40px', fontWeight: 600, fontSize: '0.9rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 10px 20px rgba(212,175,55,0.3)', textDecoration: 'none' }}>
+                Explore Project Showcase &rarr;
+              </Link>
+              <Link to="/lets-build" style={{ background: '#FDFBF7', color: '#111827', border: '1px solid rgba(212,175,55,0.4)', padding: '12px 25px', borderRadius: '40px', fontWeight: 600, fontSize: '0.9rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', boxShadow: '0 8px 15px rgba(0,0,0,0.03)', textDecoration: 'none' }}>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111827" strokeWidth="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-                Get Free Guidance
-              </button>
+                Status &amp; Contact
+              </Link>
             </div>
           </div>
 

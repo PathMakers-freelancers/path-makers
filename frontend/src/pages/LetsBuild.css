@@ -7,6 +7,7 @@
   background: #fff;
   overflow-x: hidden;
   width: 100%;
+  padding-top: calc(var(--header-height, 60px) + var(--banner-height, 34px));
 }
 
 /* Hero */
@@ -129,6 +130,65 @@
 }
 .lb-disclaimer a { color: #B98031; font-weight: 600; text-decoration: none; }
 .lb-disclaimer a:hover { text-decoration: underline; }
+
+/* Status & Historical Notice Cards */
+.lb-status-card {
+  background: #fff;
+  border: 1.5px solid rgba(185, 128, 49, 0.35);
+  border-radius: 14px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 16px rgba(185, 128, 49, 0.06);
+}
+.lb-status-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #B98031;
+  background: rgba(185, 128, 49, 0.12);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
+}
+.lb-status-lead {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: #374151;
+  margin: 0;
+}
+.lb-notice-card {
+  background: #FAF8F3;
+  border: 1px solid rgba(185, 128, 49, 0.3);
+  border-left: 4px solid #B98031;
+  border-radius: 10px;
+  padding: 1.4rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.lb-notice-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+.lb-notice-text {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #4b5563;
+  margin: 0;
+}
+.lb-contact-note {
+  background: #FAF8F3;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.2rem 1.4rem;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: #4b5563;
+}
 
 /* Contact Details Card */
 .lb-contact-card {

@@ -5,16 +5,16 @@ import './PrivacyPolicy.css';
 
 const PrivacyPolicy = () => {
   useSEO({
-    title: 'Privacy Policy — PathMakers Technologies',
+    title: 'Privacy Policy — PathMakers',
     description:
-      'Read the Privacy Policy of PathMakers Technologies to understand how we collect, process, store and protect your personal information.',
+      'Read the Privacy Policy of PathMakers, an independent freelance technology collaboration and historical software project showcase.',
     canonical: 'https://pathmakerstech.in/privacy',
     structuredData: {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
-      name: 'Privacy Policy — PathMakers Technologies',
+      name: 'Privacy Policy — PathMakers',
       url: 'https://pathmakerstech.in/privacy',
-      description: 'Privacy Policy of PathMakers Technologies.',
+      description: 'Privacy Policy for the PathMakers independent freelance software project showcase.',
     },
   });
 
@@ -28,8 +28,8 @@ const PrivacyPolicy = () => {
       num: '1',
       title: 'Introduction',
       paragraphs: [
-        'This Privacy Policy explains how PathMakers Technologies collects, uses, stores, protects and otherwise processes personal information when you visit our website, contact us, purchase or use our products, request our services, or otherwise interact with us.',
-        'By using our website or providing information to us, you acknowledge that you have read and understood this Privacy Policy and the ways in which your information may be processed as described here.',
+        'This Privacy Policy explains how PathMakers collects, uses, stores, protects and otherwise processes personal information when you visit this website, contact us, review showcased projects, or use legacy software applications associated with the PathMakers collaboration.',
+        'IMPORTANT NOTICE: PathMakers originated as an independent freelance technology collaboration during our academic years, focused on practical learning through real-world software development projects. It was not established as an incorporated company or registered business entity, and it is no longer actively accepting new development projects.',
       ],
     },
     {
@@ -37,20 +37,19 @@ const PrivacyPolicy = () => {
       num: '2',
       title: 'Information We May Collect',
       paragraphs: [
-        'We may collect information such as your name, email address, phone number, company or organisation details, billing information, communication details, account information and other information that you voluntarily provide to us.',
-        'When you use our products or services, we may process information necessary to provide, configure, maintain, secure and support those products or services.',
-        'We may also collect technical information such as IP address, browser type, device information, operating system, pages visited, access times and general usage information.',
-        'We may receive information through forms, emails, calls, meetings, product usage, support requests, payment providers and other interactions with PathMakers.',
+        'We may collect information such as your name, email address, phone number, organisation details, communication details, and other information that you voluntarily provide when contacting us.',
+        'When existing users interact with showcased or legacy applications, information necessary to operate, maintain, secure and support those applications may be processed.',
+        'We may also collect technical information such as IP address, browser type, device information, operating system, pages visited, access times and general analytics information.',
+        'We may receive information through emails, calls, WhatsApp messages, and other direct interactions.',
       ],
     },
     {
       id: 'section-3',
       num: '3',
-      title: 'How We Use Your Information',
+      title: 'How We Use Information',
       paragraphs: [
-        'We may use your information to respond to enquiries, provide quotations, deliver products and services, process transactions, configure accounts, provide support, communicate with you and maintain our business relationship.',
-        'We may use information to understand how our website and products are used, improve our services, prevent misuse, maintain security, troubleshoot issues and develop better products.',
-        'We may use your contact information to send service-related communications and, where permitted and appropriately consented to, relevant business or promotional communications.',
+        'We may use information to respond to enquiries, maintain existing showcased applications, provide technical support where applicable, and communicate regarding historical project records.',
+        'We may use aggregated analytics information to understand how the website is accessed, maintain security, troubleshoot issues, and improve website reliability.',
       ],
     },
     {
@@ -58,9 +57,9 @@ const PrivacyPolicy = () => {
       num: '4',
       title: 'How We Process and Share Information',
       paragraphs: [
-        'We may share information with employees, authorised team members, contractors, service providers, hosting providers, payment processors, communication providers and other third parties where reasonably necessary to operate our business and provide the requested services.',
+        'We may share information with authorised collaborators, hosting providers, and infrastructure or communication service providers where reasonably necessary to operate the website or maintain existing applications.',
         'We do not sell or commercially trade your personal information as a product.',
-        'We may disclose information where required by applicable law, legal process, government authority, court order, or where reasonably necessary to protect our rights, users, systems or property.',
+        'We may disclose information where required by applicable law, legal process, government authority, court order, or where reasonably necessary to protect rights, users, systems or property.',
       ],
     },
     {
@@ -141,9 +140,9 @@ const PrivacyPolicy = () => {
     {
       id: 'section-13',
       num: '13',
-      title: 'Business Transfers',
+      title: 'Project Transitions',
       paragraphs: [
-        'If PathMakers undergoes a merger, restructuring, acquisition, sale of assets or similar business transaction, personal information may be transferred as part of that transaction subject to applicable law and appropriate protections.',
+        'PathMakers is maintained as a historical showcase of projects developed during our academic-era freelance collaboration. Any transition of existing application maintenance or ownership is handled in accordance with applicable project agreements and data protection standards.',
       ],
     },
     {
@@ -151,10 +150,9 @@ const PrivacyPolicy = () => {
       num: '14',
       title: 'Changes to This Privacy Policy',
       paragraphs: [
-        'PathMakers Technologies reserves the right to modify, update or replace this Privacy Policy at any time to reflect changes in our services, technology, business practices, legal requirements or applicable regulations.',
+        'PathMakers reserves the right to modify, update or replace this Privacy Policy at any time to reflect changes in website content, technology, legal requirements or applicable regulations.',
         'The updated version will be published on this page with a revised Last Updated date.',
-        'Where a change is material and notification is required or reasonably appropriate, we will notify affected clients or users through email, account notifications, website notices or another reasonable communication method.',
-        'Your continued use of our website or applicable services after an updated Privacy Policy becomes effective will be subject to the updated policy, to the extent permitted by applicable law.',
+        'Your continued use of this website or applicable showcase links after an updated Privacy Policy becomes effective will be subject to the updated policy, to the extent permitted by applicable law.',
       ],
     },
     {
@@ -162,8 +160,8 @@ const PrivacyPolicy = () => {
       num: '15',
       title: 'Contact and Privacy Enquiries',
       paragraphs: [
-        'If you have questions, requests, complaints or concerns regarding this Privacy Policy or the processing of your personal information, you may contact PathMakers Technologies through the official contact details provided on our website.',
-        'We will review and respond to privacy-related requests in accordance with applicable law and our reasonable verification and grievance-handling procedures.',
+        'If you have questions, requests, complaints or concerns regarding this Privacy Policy or the processing of your personal information, you may contact PathMakers through the general contact details provided on this website.',
+        'We will review and respond to privacy-related requests in accordance with applicable law and reasonable verification procedures.',
       ],
     },
   ];
@@ -188,14 +186,14 @@ const PrivacyPolicy = () => {
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
               </svg>
-              <strong>PathMakers Technologies</strong>
+              <strong>PathMakers (Independent Freelance Collaboration)</strong>
             </div>
             <div className="legal-meta-item">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <circle cx="12" cy="12" r="10"></circle>
                 <polyline points="12 6 12 12 16 14"></polyline>
               </svg>
-              <span>Last Updated: October 4, 2026</span>
+              <span>Last Updated: December 13, 2026</span>
             </div>
           </div>
         </div>
@@ -225,7 +223,7 @@ const PrivacyPolicy = () => {
                         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                         <polyline points="22,6 12,13 2,6"></polyline>
                       </svg>
-                      Contact PathMakers Privacy Team
+                      General Contact Details
                     </div>
                     <div className="legal-contact-grid">
                       <div className="legal-contact-item">
@@ -236,8 +234,8 @@ const PrivacyPolicy = () => {
                           </svg>
                         </div>
                         <div className="legal-contact-info">
-                          <strong>Address</strong>
-                          <p>P.Velur, Namakkal District, Tamil Nadu, India</p>
+                          <strong>Region</strong>
+                          <p>Namakkal District, Tamil Nadu, India</p>
                         </div>
                       </div>
                       <div className="legal-contact-item">
@@ -248,8 +246,8 @@ const PrivacyPolicy = () => {
                           </svg>
                         </div>
                         <div className="legal-contact-info">
-                          <strong>Email Us</strong>
-                          <p>noreply.pathmakers@gmail.com</p>
+                          <strong>Email</strong>
+                          <p><a href="mailto:noreply.pathmakers@gmail.com">noreply.pathmakers@gmail.com</a></p>
                         </div>
                       </div>
                       <div className="legal-contact-item">
@@ -259,8 +257,8 @@ const PrivacyPolicy = () => {
                           </svg>
                         </div>
                         <div className="legal-contact-info">
-                          <strong>Call Us</strong>
-                          <p>+91 7200754566</p>
+                          <strong>Phone</strong>
+                          <p><a href="tel:+919994830372">+91 9994830372</a></p>
                         </div>
                       </div>
                     </div>

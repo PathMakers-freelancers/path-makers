@@ -7,7 +7,7 @@ import './NotFound.css';
 
 const NotFound = () => {
   useSEO({
-    title: '404 - Page Not Found | PathMakers Technologies',
+    title: '404 - Page Not Found | PathMakers',
     description: "Oops, I think we're lost. Let's get you back to somewhere familiar.",
     canonical: 'https://pathmakerstech.in/404',
     noindex: true,
@@ -19,10 +19,10 @@ const NotFound = () => {
       <header className="nf-header">
         <div className="nf-header-container">
           <Link to="/" className="nf-logo-link">
-            <img src={pmLogo} alt="Pathmakers Logo" className="nf-logo-img" />
+            <img src={pmLogo} alt="PathMakers Logo" className="nf-logo-img" />
             <div className="nf-logo-text">
               <strong>PATHMAKERS</strong>
-              <span>TECHNOLOGIES</span>
+              <span>TECH COLLABORATION</span>
             </div>
           </Link>
         </div>

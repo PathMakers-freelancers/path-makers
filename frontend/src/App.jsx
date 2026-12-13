@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import './App.css';
 import Header from './components/Header';
+import AnnouncementBar from './components/AnnouncementBar';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import ErrorBoundary from './components/ErrorBoundary';
@@ -52,7 +53,12 @@ function AppContent() {
 
   return (
     <div className="app-container">
-      {!is404Page && <Header />}
+      {!is404Page && (
+        <>
+          <AnnouncementBar />
+          <Header />
+        </>
+      )}
       <ErrorBoundary>
         <Routes>
           {/* Main routes */}
